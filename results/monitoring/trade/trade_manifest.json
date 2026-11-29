@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-11-28T06:44:54.262450-06:00",
+  "as_of": "2026-11-29T06:47:31.052437-06:00",
   "eligible_fits": 6,
   "interpretation": "Historical exploratory associations; repeated shipping exposures and common crisis shocks limit causal interpretation. Official FX may differ from market rates. Pointwise slope intervals are not simultaneous.",
-  "observation_fingerprint": "625a36de0f7b537f8b8bb7d5a697e7ebe125c7432bb45a1a90f7e5393c08096f",
+  "observation_fingerprint": "a305633f1d6961e503d5dd32f3d4053e25187032d4d6359aa11c144a1e8638b1",
   "outputs": {
     "cereal_dependence.csv": {
       "rows": 127,
@@ -38,20 +38,20 @@
   "plan_sha256": "869b45de8bca7f9925bfd950d1b5585f135a231e4e3f931ff6623c6d9bab645c",
   "planned_fits": 192,
   "plot_sha256": "29c46a408c2ecb7d578883acaf5ae1820a8bd87d7f6b58bcfe6e9d5180167db8",
-  "report_sha256": "7db949b110168e8f8671addfcd8802d1e44e08d67751e4e75912902aace47074",
+  "report_sha256": "096f4d905ae4c862d83782d561ce4f579fcba0e524ed0aeeb24c675736e972dd",
   "schema_version": 1,
   "source_manifests": {
     "climate": {
-      "sha256": "14780d856f6f662ba576c72bc6d87c6b828b645e35668ca709f896be12b0b52a",
+      "sha256": "694f9a0b1e361a516c2b450e95e2f93bac7dedd911ce3655c8f02ad735bcc6dd",
       "snapshot_id": "98a3fa22b76d4f5641511c66fd0fb2a17221054f32d9f51b853cb9a7d6cbcef4"
     },
     "economic": {
-      "sha256": "1b8305b5fba92050a5a6e5e72e1c62ee94a792849e019d8df200e8fe3013ac3e",
+      "sha256": "ce28901c5e72bae118925f477d888ec84e95a09689aa4f1793f5ad8236b612a3",
       "snapshot_id": "926230a11f17cf2ac759779a3b362c78a3993aad953c142182d1cd3e054bd017"
     },
     "shipping": {
-      "sha256": "77536f82e625a420e26b2f4c55ad9816432c88551215edbf6e1e2ee0b9cd9994",
-      "snapshot_id": "cc27ffb5ad2ae72f6c797c9f18902bc7a760f9140cb3f12fb7debe344b5977d0"
+      "sha256": "68675f07c6f4111b3290fa105d9a00c6daf0be2bcb1879fd7146895073f9ca7f",
+      "snapshot_id": "3e5a477bb6482012f1e5183c7e58abea8d61c47cfc31e0019503d7a12aed4961"
     }
   }
 }
