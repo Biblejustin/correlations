@@ -1478,7 +1478,7 @@ source_row,country,stream_id,period_start,period_end,reason,source_provisional
 1477,LBN,3c1f8d84c35f92a69284,2026-10-19,2026-10-25,low_testing,True
 1478,LBN,3c1f8d84c35f92a69284,2026-11-02,2026-11-08,low_testing,True
 1479,LBN,3c1f8d84c35f92a69284,2026-11-09,2026-11-15,low_testing,True
-1480,LBN,3c1f8d84c35f92a69284,2026-11-16,2026-11-22,reporting_lag,True
+1480,LBN,3c1f8d84c35f92a69284,2026-11-16,2026-11-22,low_testing,True
 1481,PSE,877a128da6a13a050a0d,2017-01-02,2017-01-08,low_testing,True
 1482,PSE,877a128da6a13a050a0d,2017-01-09,2017-01-15,low_testing,True
 1483,PSE,877a128da6a13a050a0d,2017-01-16,2017-01-22,low_testing,True
@@ -2642,7 +2642,7 @@ source_row,country,stream_id,period_start,period_end,reason,source_provisional
 2641,UKR,,2026-11-09,2026-11-15,excluded_non_sentinel,True
 2642,UKR,f2db5a970558fea2477e,2026-11-09,2026-11-15,low_testing,True
 2643,UKR,,2026-11-16,2026-11-22,excluded_non_sentinel,True
-2644,UKR,f2db5a970558fea2477e,2026-11-16,2026-11-22,reporting_lag,True
+2644,UKR,f2db5a970558fea2477e,2026-11-16,2026-11-22,low_testing,True
 2645,YEM,,2019-01-14,2019-01-20,excluded_non_sentinel,True
 2646,YEM,,2019-01-21,2019-01-27,excluded_non_sentinel,True
 2647,YEM,,2019-01-28,2019-02-03,excluded_non_sentinel,True

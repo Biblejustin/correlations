@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-11-29T12:49:05.453834+00:00",
+  "generated_at": "2026-11-30T12:51:09.827368+00:00",
   "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
   "stages": [
     {
       "stage": "analyze",
       "status": "passed",
       "returncode": 0,
-      "seconds": 3.08,
+      "seconds": 3.14,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/analyze.log"
     },
     {
       "stage": "lag_test",
       "status": "passed",
       "returncode": 0,
-      "seconds": 1.78,
+      "seconds": 1.88,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/lag_test.log"
     },
     {
       "stage": "cycle_fold",
       "status": "passed",
       "returncode": 0,
-      "seconds": 3.63,
+      "seconds": 3.53,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/cycle_fold.log"
     },
     {
       "stage": "spectral",
       "status": "passed",
       "returncode": 0,
-      "seconds": 4.73,
+      "seconds": 4.68,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/spectral.log"
     },
     {
       "stage": "wars",
       "status": "passed",
       "returncode": 0,
-      "seconds": 3.68,
+      "seconds": 3.73,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/wars.log"
     },
     {
@@ -48,14 +48,14 @@
       "stage": "israel",
       "status": "passed",
       "returncode": 0,
-      "seconds": 13.11,
+      "seconds": 13.31,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/israel.log"
     },
     {
       "stage": "flares_quakes",
       "status": "passed",
       "returncode": 0,
-      "seconds": 1.62,
+      "seconds": 1.67,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/flares_quakes.log"
     },
     {
@@ -76,14 +76,14 @@
       "stage": "volcanoes",
       "status": "passed",
       "returncode": 0,
-      "seconds": 3.03,
+      "seconds": 3.08,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/volcanoes.log"
     },
     {
       "stage": "cyclones",
       "status": "passed",
       "returncode": 0,
-      "seconds": 2.42,
+      "seconds": 2.47,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/cyclones.log"
     },
     {
@@ -97,42 +97,42 @@
       "stage": "meta_analysis",
       "status": "passed",
       "returncode": 0,
-      "seconds": 29.81,
+      "seconds": 31.73,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/meta_analysis.log"
     },
     {
       "stage": "trends_meta",
       "status": "passed",
       "returncode": 0,
-      "seconds": 22.68,
+      "seconds": 22.63,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/trends_meta.log"
     },
     {
       "stage": "pattern_analysis",
       "status": "passed",
       "returncode": 0,
-      "seconds": 18.87,
+      "seconds": 19.17,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/pattern_analysis.log"
     },
     {
       "stage": "signs_overlay",
       "status": "passed",
       "returncode": 0,
-      "seconds": 6.94,
+      "seconds": 6.74,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/signs_overlay.log"
     },
     {
       "stage": "contractions_analysis",
       "status": "passed",
       "returncode": 0,
-      "seconds": 6.23,
+      "seconds": 6.34,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/contractions_analysis.log"
     },
     {
       "stage": "periodogram_extended",
       "status": "passed",
       "returncode": 0,
-      "seconds": 17.53,
+      "seconds": 18.88,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/periodogram_extended.log"
     },
     {
@@ -153,42 +153,42 @@
       "stage": "chains",
       "status": "passed",
       "returncode": 0,
-      "seconds": 17.23,
+      "seconds": 16.83,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/chains.log"
     },
     {
       "stage": "wars_split",
       "status": "passed",
       "returncode": 0,
-      "seconds": 4.83,
+      "seconds": 4.93,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/wars_split.log"
     },
     {
       "stage": "granger",
       "status": "passed",
       "returncode": 0,
-      "seconds": 2.83,
+      "seconds": 2.94,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/granger.log"
     },
     {
       "stage": "regional",
       "status": "passed",
       "returncode": 0,
-      "seconds": 3.08,
+      "seconds": 2.83,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/regional.log"
     },
     {
       "stage": "regional_quakes",
       "status": "passed",
       "returncode": 0,
-      "seconds": 3.04,
+      "seconds": 3.28,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/regional_quakes.log"
     },
     {
       "stage": "ucdp_compare",
       "status": "passed",
       "returncode": 0,
-      "seconds": 3.78,
+      "seconds": 3.68,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/ucdp_compare.log"
     },
     {
@@ -202,42 +202,42 @@
       "stage": "monitor_regional",
       "status": "passed",
       "returncode": 0,
-      "seconds": 47.51,
+      "seconds": 46.95,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/monitor_regional.log"
     },
     {
       "stage": "monitor_trade",
       "status": "passed",
       "returncode": 0,
-      "seconds": 42.59,
+      "seconds": 43.89,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/monitor_trade.log"
     },
     {
       "stage": "flood_linkage_audit",
       "status": "passed",
       "returncode": 0,
-      "seconds": 48.61,
+      "seconds": 49.71,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/flood_linkage_audit.log"
     },
     {
       "stage": "make_figures",
       "status": "passed",
       "returncode": 0,
-      "seconds": 3.33,
+      "seconds": 3.42,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/make_figures.log"
     },
     {
       "stage": "make_more_figures",
       "status": "passed",
       "returncode": 0,
-      "seconds": 6.93,
+      "seconds": 6.89,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/make_more_figures.log"
     },
     {
       "stage": "dashboard",
       "status": "passed",
       "returncode": 0,
-      "seconds": 5.33,
+      "seconds": 5.43,
       "log": "/home/ubuntu/correlations-workspace/correlations/logs/dashboard.log"
     }
   ]

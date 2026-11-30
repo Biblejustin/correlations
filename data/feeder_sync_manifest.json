@@ -48,7 +48,7 @@
     {
       "repository": "astronomical-signs",
       "repository_url": "https://github.com/Biblejustin/astronomical-signs",
-      "sha256": "48863fb003c8d91c7b71e6aad5d19316a2a843c0947194176e08e34da6e60226",
+      "sha256": "446d6d7f6aefbb35c5c8de36048fc800646e431c4005695497bdfe26c92104a3",
       "size_bytes": 6710,
       "source_path": "data/eclipses/monitor.json",
       "source_state": "local_working_copy",
@@ -57,7 +57,7 @@
     {
       "repository": "astronomical-signs",
       "repository_url": "https://github.com/Biblejustin/astronomical-signs",
-      "sha256": "e42a58e277ab4ee21fdcb31c5429273db427d6286dd82829c821d4adb5c584f1",
+      "sha256": "cb788fe4f054e22372f3f25bcd87549d6502a6ad3c79d4ceaca469a51c9f7cc0",
       "size_bytes": 4752,
       "source_path": "data/eclipses/report.md",
       "source_state": "local_working_copy",
@@ -147,7 +147,7 @@
     {
       "repository": "israel-pressure-disasters",
       "repository_url": "https://github.com/Biblejustin/israel-pressure-disasters",
-      "sha256": "108254c4b47af3b06a1600f2296c93a688d8a0bad2a8f9b98d0142fb396ed0c8",
+      "sha256": "354c5a4378cbab1e44835a6cdad5814f06206a9d7a374723f30bb8ca922f8f41",
       "size_bytes": 1963,
       "source_path": "data/analysis_manifest.json",
       "source_state": "local_working_copy",
@@ -237,7 +237,7 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "5645371bd6e5c381cd81f0408c87fae6a358c664f7d71cf04bb790687b81caf0",
+      "sha256": "0921edd22fbbbc37e70d307d8aa238c37aff347b16fb09a2091902705e44e1eb",
       "size_bytes": 12493,
       "source_path": "data/climate/source_manifest.json",
       "source_state": "local_working_copy",
@@ -264,8 +264,8 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "b6d28fd40c02f734d79d2124ebcb2e9c7bdc28746f53a29fffbcac5077ced5a6",
-      "size_bytes": 2749196,
+      "sha256": "e7d966a2416496eca5c4fc4ef7d9ff7681a55dae35f09467b561152d272b8e9e",
+      "size_bytes": 2749439,
       "source_path": "data/kinneret_levels.csv",
       "source_state": "local_working_copy",
       "target": "data/israel_monitoring/israel-rain-agriculture/data/kinneret_levels.csv"
@@ -273,7 +273,7 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "f736bc7170d32edeb1f62eb2a4b2a0e405570b8bb34589b9bec0a4491bb63904",
+      "sha256": "5d2696e964873c6556f612823295e07c35a2e490164c71113e6cebfe09ed95b8",
       "size_bytes": 39237,
       "source_path": "data/water_covariates_reported.csv",
       "source_state": "local_working_copy",
@@ -282,7 +282,7 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "27e026bbb685471989c6e4f3cfd1afbeb27b82d6b68ffd9bdb8b590983fa6aa5",
+      "sha256": "486eb909ff2ea521d435fa0b0043f52215f4d0db7c81ad7a5c21546d595f2a02",
       "size_bytes": 4686,
       "source_path": "data/water_security_metadata.json",
       "source_state": "local_working_copy",
@@ -309,7 +309,7 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "bf30240e531dbacea512d840bfcdf5c81f8c3a7550636420fa7f46b9213f6f0a",
+      "sha256": "cd99d1b277e4ed2cf03fbe0a1ec4372498a2a7c1aff92f1e49237df45e816747",
       "size_bytes": 8232,
       "source_path": "results/climate_monitor.json",
       "source_state": "local_working_copy",
@@ -363,7 +363,7 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "d021bf18d20298c1cd92966451239f674da45dc309d93eba2b698c0ee586e0dc",
+      "sha256": "49da9c1f4309189e3843607012adfaa7810610203aed54a9bc3b2e4fdf6c5a81",
       "size_bytes": 1595,
       "source_path": "results/crop_rain_manifest.json",
       "source_state": "local_working_copy",
