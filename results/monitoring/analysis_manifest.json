@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-11-30",
+  "generated_date": "2026-12-01",
   "config": {
     "schema_version": 1,
     "countries": [
@@ -31,7 +31,7 @@
   },
   "n_permutations": 1999,
   "input_observation_rows": 110934,
-  "observation_table_fingerprint": "9e8cf56869a8e607b6daf459d131e2025ee37bacc50f12cf39d9de4b0f7a1fdc",
+  "observation_table_fingerprint": "2eec6d08c4e61d1148143b7253c2403cc7d096e6feb2fca2fa0eef4245b55637",
   "annual_panel_rows": 2659,
   "registered_lag_tests": 72,
   "estimable_lag_tests": 18,

@@ -141,6 +141,7 @@ ISR,2026-07,,,0,0,,,ILS,False,no eligible fixed price basket
 ISR,2026-08,,,0,0,,,ILS,False,no eligible fixed price basket
 ISR,2026-09,,,0,0,,,ILS,False,no eligible fixed price basket
 ISR,2026-10,,,0,0,,,ILS,False,no eligible fixed price basket
+ISR,2026-11,,,0,0,,,ILS,False,no eligible fixed price basket
 PSE,2015-01,,,4,47,0.0851063829787234,ILS,,False,incomplete fixed price basket
 PSE,2015-02,,,4,47,0.0851063829787234,ILS,,False,incomplete fixed price basket
 PSE,2015-03,,,4,47,0.0851063829787234,ILS,,False,incomplete fixed price basket
@@ -283,6 +284,7 @@ PSE,2026-07,,,0,47,0.0,ILS,,False,incomplete fixed price basket
 PSE,2026-08,,,0,47,0.0,ILS,,False,incomplete fixed price basket
 PSE,2026-09,,,0,47,0.0,ILS,,False,incomplete fixed price basket
 PSE,2026-10,,,0,47,0.0,ILS,,False,incomplete fixed price basket
+PSE,2026-11,,,0,47,0.0,ILS,,False,incomplete fixed price basket
 LBN,2015-01,,,9,15,0.6,LBP,LBP,True,incomplete fixed price basket
 LBN,2015-02,,,7,15,0.4666666666666667,LBP,LBP,True,incomplete fixed price basket
 LBN,2015-03,,,7,15,0.4666666666666667,LBP,LBP,True,incomplete fixed price basket
@@ -425,6 +427,7 @@ LBN,2026-07,,,6,15,0.4,LBP,LBP,True,incomplete fixed price basket
 LBN,2026-08,,,6,15,0.4,LBP,LBP,True,incomplete fixed price basket
 LBN,2026-09,,,0,15,0.0,LBP,LBP,True,incomplete fixed price basket
 LBN,2026-10,,,0,15,0.0,LBP,LBP,True,incomplete fixed price basket
+LBN,2026-11,,,0,15,0.0,LBP,LBP,True,incomplete fixed price basket
 UKR,2015-01,,,0,104,0.0,UAH,UAH,True,incomplete fixed price basket
 UKR,2015-02,,,0,104,0.0,UAH,UAH,True,incomplete fixed price basket
 UKR,2015-03,0.9401259231553777,156.03037995643808,104,104,1.0,UAH,UAH,True,eligible
@@ -567,6 +570,7 @@ UKR,2026-07,,,46,104,0.4423076923076923,UAH,UAH,True,incomplete fixed price bask
 UKR,2026-08,,,46,104,0.4423076923076923,UAH,UAH,True,incomplete fixed price basket
 UKR,2026-09,,,46,104,0.4423076923076923,UAH,UAH,True,incomplete fixed price basket
 UKR,2026-10,,,46,104,0.4423076923076923,UAH,UAH,True,incomplete fixed price basket
+UKR,2026-11,,,0,104,0.0,UAH,UAH,True,incomplete fixed price basket
 SDN,2015-01,,,12,18,0.6666666666666666,SDG,SDG,True,incomplete fixed price basket
 SDN,2015-02,,,12,18,0.6666666666666666,SDG,SDG,True,incomplete fixed price basket
 SDN,2015-03,,,12,18,0.6666666666666666,SDG,SDG,True,incomplete fixed price basket
@@ -709,6 +713,7 @@ SDN,2026-07,,,10,18,0.5555555555555556,SDG,SDG,True,incomplete fixed price baske
 SDN,2026-08,,,10,18,0.5555555555555556,SDG,SDG,True,incomplete fixed price basket
 SDN,2026-09,,,9,18,0.5,SDG,SDG,True,incomplete fixed price basket
 SDN,2026-10,,,10,18,0.5555555555555556,SDG,SDG,True,incomplete fixed price basket
+SDN,2026-11,,,0,18,0.0,SDG,SDG,True,incomplete fixed price basket
 ETH,2015-01,,,8,12,0.6666666666666666,ETB,ETB,True,incomplete fixed price basket
 ETH,2015-02,0.0,0.0,9,12,0.75,ETB,ETB,True,eligible
 ETH,2015-03,0.002645504188424175,0.26490066225166586,9,12,0.75,ETB,ETB,True,eligible
@@ -851,6 +856,7 @@ ETH,2026-07,,,3,12,0.25,ETB,ETB,True,incomplete fixed price basket
 ETH,2026-08,,,3,12,0.25,ETB,ETB,True,incomplete fixed price basket
 ETH,2026-09,,,3,12,0.25,ETB,ETB,True,incomplete fixed price basket
 ETH,2026-10,,,0,12,0.0,ETB,ETB,True,incomplete fixed price basket
+ETH,2026-11,,,0,12,0.0,ETB,ETB,True,incomplete fixed price basket
 SOM,2015-01,,,30,84,0.35714285714285715,SLS;SOS,SOS,False,incomplete fixed price basket
 SOM,2015-02,,,44,84,0.5238095238095238,SLS;SOS,SOS,False,incomplete fixed price basket
 SOM,2015-03,,,30,84,0.35714285714285715,SLS;SOS,SOS,False,incomplete fixed price basket
@@ -993,6 +999,7 @@ SOM,2026-07,,,0,84,0.0,SLS;SOS,SOS,False,incomplete fixed price basket
 SOM,2026-08,,,0,84,0.0,SLS;SOS,SOS,False,incomplete fixed price basket
 SOM,2026-09,,,0,84,0.0,SLS;SOS,SOS,False,incomplete fixed price basket
 SOM,2026-10,,,0,84,0.0,SLS;SOS,SOS,False,incomplete fixed price basket
+SOM,2026-11,,,0,84,0.0,SLS;SOS,SOS,False,incomplete fixed price basket
 YEM,2015-01,,,24,102,0.23529411764705882,YER,YER,True,incomplete fixed price basket
 YEM,2015-02,,,24,102,0.23529411764705882,YER,YER,True,incomplete fixed price basket
 YEM,2015-03,,,24,102,0.23529411764705882,YER,YER,True,incomplete fixed price basket
@@ -1135,3 +1142,4 @@ YEM,2026-07,,,44,102,0.43137254901960786,YER,YER,True,incomplete fixed price bas
 YEM,2026-08,,,44,102,0.43137254901960786,YER,YER,True,incomplete fixed price basket
 YEM,2026-09,,,44,102,0.43137254901960786,YER,YER,True,incomplete fixed price basket
 YEM,2026-10,,,44,102,0.43137254901960786,YER,YER,True,incomplete fixed price basket
+YEM,2026-11,,,0,102,0.0,YER,YER,True,incomplete fixed price basket
