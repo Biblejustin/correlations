@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-01T06:51:00.054336-06:00",
+  "as_of": "2026-12-02T06:51:37.034897-06:00",
   "eligible_fits": 6,
   "interpretation": "Historical exploratory associations; repeated shipping exposures and common crisis shocks limit causal interpretation. Official FX may differ from market rates. Pointwise slope intervals are not simultaneous.",
-  "observation_fingerprint": "4fd8318113b1e71013b476e8cabc0d6132a22ff74f3d0c15f1d3a097f5e75a3e",
+  "observation_fingerprint": "8d6a7ec04c14cbfc2930ab12f84efbf64c382a7c7da8c570be250081a1fb565b",
   "outputs": {
     "cereal_dependence.csv": {
       "rows": 127,
@@ -26,7 +26,7 @@
     },
     "shipping_monthly.csv": {
       "rows": 285,
-      "sha256": "99f5bdad91b05193aedb9f5d799487572d2b09c4d2f4d24f4aca98697d57e1ea"
+      "sha256": "451b5909e2ab64409fdbdb69f8a5639e12d28243dc2164402b1e138769df6524"
     },
     "trade_food_tests.csv": {
       "rows": 192,
@@ -38,20 +38,20 @@
   "plan_sha256": "869b45de8bca7f9925bfd950d1b5585f135a231e4e3f931ff6623c6d9bab645c",
   "planned_fits": 192,
   "plot_sha256": "29c46a408c2ecb7d578883acaf5ae1820a8bd87d7f6b58bcfe6e9d5180167db8",
-  "report_sha256": "6657e025eeff710f5c782492ddb0bb6531cf14569cc2283f114940a95015434c",
+  "report_sha256": "4df13b3bc5ee73f6d9db6088294748b35abf77df73b94b5a976197bfe0eb7922",
   "schema_version": 1,
   "source_manifests": {
     "climate": {
-      "sha256": "baa7a6e4454f482b8009c2b07165c36d5004cb1edac8df3f5b7ab3b96635fcaf",
-      "snapshot_id": "d6f1d885708f335a62bd9184feade2fdc4d1a4b8e15f6f9b8a193b742748b58b"
+      "sha256": "3d25ac8811584d93725a206616c895ad5aaa865ed40fa01bae0719350a4b7f0c",
+      "snapshot_id": "4206177d16823592c1b653d3e99222b06906229ab56d1036d85dc25646a22ca8"
     },
     "economic": {
-      "sha256": "78bf9e4afb516a8c4af7875adfba0e69acf78905e5128c43e83ee2adbe996969",
+      "sha256": "55ea204ec1da617329bcc9344071eee86f4bb0ecbff9f6abb6c595cd311812e3",
       "snapshot_id": "926230a11f17cf2ac759779a3b362c78a3993aad953c142182d1cd3e054bd017"
     },
     "shipping": {
-      "sha256": "68675f07c6f4111b3290fa105d9a00c6daf0be2bcb1879fd7146895073f9ca7f",
-      "snapshot_id": "3e5a477bb6482012f1e5183c7e58abea8d61c47cfc31e0019503d7a12aed4961"
+      "sha256": "d9b0c5961d962c4694bace1d303b4eba7d4a8efe86bec305945ddce3ed4e9b1f",
+      "snapshot_id": "7120f25c91067b4a587f1c3740362fa5926709e3effeca0f435727a95fdc8555"
     }
   }
 }

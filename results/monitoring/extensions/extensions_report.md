@@ -1,6 +1,6 @@
 # Climate, respiratory and purchasing-power monitors
 
-Reference date: 2026-12-01 (America/Chicago). Exact cutoff: 2026-12-01T06:50:56.964213-06:00.
+Reference date: 2026-12-02 (America/Chicago). Exact cutoff: 2026-12-02T06:51:33.275001-06:00.
 
 Historical exploratory extensions. Source revisions are retained; reference dates do not reconstruct release-time availability. These measures support observation and comparison, not prophetic-fulfillment claims.
 
@@ -8,9 +8,9 @@ Historical exploratory extensions. Source revisions are retained; reference date
 
 | Index | Latest complete observation window | Value, °C anomaly | Product |
 |---|---|---:|---|
-| RNI | 2026-10-01–2026-10-31 | +2.16 | Relative ERSSTv6; 1991-2020 baseline |
+| RNI | 2026-10-01–2026-10-31 | +2.30 | Relative ERSSTv6; 1991-2020 baseline |
 | DMI | 2026-07-01–2026-07-31 | +0.54 | HadISST1.1; NOAA PSL Dipole Mode Index |
-| RONI | 2026-08-01–2026-10-31 | +1.97 | Relative ERSSTv6; 1991-2020 baseline; three-month running mean |
+| RONI | 2026-08-01–2026-10-31 | +2.01 | Relative ERSSTv6; 1991-2020 baseline; three-month running mean |
 
 Paired complete calendar years: 1950–2025 (76 years). Monthly RNI supplies the annual ENSO control; seasonal RONI spans its full three-month window. DMI measures the Indian Ocean west-minus-east sea-surface-temperature gradient. CPC values may revise; DMI is preliminary. No partial annual values or inferred local rainfall.
 
