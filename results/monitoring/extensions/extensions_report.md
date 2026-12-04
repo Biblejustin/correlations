@@ -1,6 +1,6 @@
 # Climate, respiratory and purchasing-power monitors
 
-Reference date: 2026-12-03 (America/Chicago). Exact cutoff: 2026-12-03T06:45:48.581748-06:00.
+Reference date: 2026-12-04 (America/Chicago). Exact cutoff: 2026-12-04T06:52:40.751167-06:00.
 
 Historical exploratory extensions. Source revisions are retained; reference dates do not reconstruct release-time availability. These measures support observation and comparison, not prophetic-fulfillment claims.
 
@@ -8,9 +8,9 @@ Historical exploratory extensions. Source revisions are retained; reference date
 
 | Index | Latest complete observation window | Value, °C anomaly | Product |
 |---|---|---:|---|
-| RNI | 2026-10-01–2026-10-31 | +2.30 | Relative ERSSTv6; 1991-2020 baseline |
+| RNI | 2026-11-01–2026-11-30 | +2.09 | Relative ERSSTv6; 1991-2020 baseline |
 | DMI | 2026-07-01–2026-07-31 | +0.54 | HadISST1.1; NOAA PSL Dipole Mode Index |
-| RONI | 2026-08-01–2026-10-31 | +2.01 | Relative ERSSTv6; 1991-2020 baseline; three-month running mean |
+| RONI | 2026-09-01–2026-11-30 | +2.15 | Relative ERSSTv6; 1991-2020 baseline; three-month running mean |
 
 Paired complete calendar years: 1950–2025 (76 years). Monthly RNI supplies the annual ENSO control; seasonal RONI spans its full three-month window. DMI measures the Indian Ocean west-minus-east sea-surface-temperature gradient. CPC values may revise; DMI is preliminary. No partial annual values or inferred local rainfall.
 
@@ -42,7 +42,7 @@ Table lists all passing fits; [all 90 global fits](global_climate_sensitivity.cs
 | Country / stream | Expected ISO week | Tested | Positivity | Seasonal baseline | Difference | Status |
 |---|---|---:|---:|---:|---:|---|
 | ETH / 53b5453d | 2026-W47 | — | — | 15.6% | — | unobserved week |
-| ISR / 3007b668 | 2026-W47 | — | — | — | — | unobserved week |
+| ISR / 3007b668 | 2026-W47 | 69 | — | — | — | low testing; provisional |
 | LBN / 3c1f8d84 | 2026-W47 | 28 | — | — | — | low testing; provisional |
 | PSE / 877a128d | 2026-W47 | — | — | — | — | unobserved week |
 | SDN / 64ca22ca | 2026-W47 | — | — | — | — | unobserved week |
