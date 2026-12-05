@@ -17,7 +17,7 @@
     "SOM",
     "YEM"
   ],
-  "fetched_at": "2026-12-04T12:39:53.641419+00:00",
+  "fetched_at": "2026-12-05T12:40:16.267477+00:00",
   "history": {
     "accepted_periods": 99,
     "geographic_comparability_verified": false,
@@ -111,13 +111,13 @@
     ],
     "requests": [
       {
-        "fetched_at": "2026-12-04T12:39:52.331310+00:00",
+        "fetched_at": "2026-12-05T12:40:06.560689+00:00",
         "published_at": null,
         "sha256": "afbdf8a31d947c7c92dc4dfd8a9c960cedd7b6b71d0bfd4e7f837aeadb0c87d5",
         "url": "https://data.humdata.org/api/3/action/package_show?id=global-acute-food-insecurity-country-data"
       },
       {
-        "fetched_at": "2026-12-04T12:39:53.641419+00:00",
+        "fetched_at": "2026-12-05T12:40:16.267477+00:00",
         "published_at": "Wed, 02 Dec 2026 11:17:15 GMT",
         "sha256": "1f181938737e632490269a2a5e34d5cbf99feabdbf336112695acb2bd3f8665b",
         "url": "https://data.humdata.org/dataset/7a7e7428-b8d7-4d2e-91d3-19100500e016/resource/23d51849-5926-422c-a58a-f9bd68088f20/download/ipc_global_national_long.csv"
@@ -134,13 +134,13 @@
   "provenance_note": "Publication time may be unavailable; ingestion time is not publication time.",
   "requests": [
     {
-      "fetched_at": "2026-12-04T12:39:52.331310+00:00",
+      "fetched_at": "2026-12-05T12:40:06.560689+00:00",
       "published_at": null,
       "sha256": "afbdf8a31d947c7c92dc4dfd8a9c960cedd7b6b71d0bfd4e7f837aeadb0c87d5",
       "url": "https://data.humdata.org/api/3/action/package_show?id=global-acute-food-insecurity-country-data"
     },
     {
-      "fetched_at": "2026-12-04T12:39:53.641419+00:00",
+      "fetched_at": "2026-12-05T12:40:16.267477+00:00",
       "published_at": "Wed, 02 Dec 2026 11:17:15 GMT",
       "sha256": "1f181938737e632490269a2a5e34d5cbf99feabdbf336112695acb2bd3f8665b",
       "url": "https://data.humdata.org/dataset/7a7e7428-b8d7-4d2e-91d3-19100500e016/resource/23d51849-5926-422c-a58a-f9bd68088f20/download/ipc_global_national_long.csv"
@@ -148,6 +148,6 @@
   ],
   "rows": 404,
   "schema_version": 1,
-  "sha256": "2a960847fd4fc746444f915932a65afd1958bee8563fe8b8bb5000cf9efac317",
+  "sha256": "7cf0af7bf3b6f2a49c927abc5e5cb1bc46dad2b93f8978aa449505728fe0ff14",
   "source_id": "ipc"
 }
