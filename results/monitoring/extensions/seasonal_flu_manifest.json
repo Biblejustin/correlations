@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-06T12:45:38.344088+00:00",
+  "as_of_utc": "2026-12-07T12:46:33.066238+00:00",
   "design_fixed_at_utc": "2026-09-06T02:29:50Z",
   "input_rows": 111057,
-  "latest_expected_week_end": "2026-11-22",
-  "latest_expected_week_start": "2026-11-16",
+  "latest_expected_week_end": "2026-11-29",
+  "latest_expected_week_start": "2026-11-23",
   "limitations": [
     "Descriptive positivity differences, not outbreak diagnoses, calibrated p-values or population infection prevalence.",
     "Calendar-complete, sufficiently tested observations do not establish reporting-site coverage; site coverage remains unverified.",
@@ -12,10 +12,10 @@
     "Missing, invalid, partial, projected and low-testing weeks are unavailable; absent weeks are never filled with zero."
   ],
   "output_sha256": {
-    "seasonal_flu.md": "6ae373fae68ea4032ea969db2057c6a4f9a6768d1e98fab383f80027cb5cc03e",
-    "seasonal_flu_baseline_windows.csv": "e3dc053b6e75cfb76ccac5d9126b765cbaed7820d4cd6666c8fa25a4910665cc",
-    "seasonal_flu_row_quality.csv": "2b769b5b787e8151f0f371ac0bf876072c07015985d87ac12a7a9ac362fd6801",
-    "seasonal_flu_weekly.csv": "851c7b77fb282663fb16d514e67735c0b09038477cebbb9337dd6afaf2023bf4"
+    "seasonal_flu.md": "65375d2f39e3993203a2edbc49e558f983fdc6a13373e62cf87771f0111d5f49",
+    "seasonal_flu_baseline_windows.csv": "9b11e4643f0aa765b9ba243dc49cbd13c712a8cf1234140f616e0c227f33288d",
+    "seasonal_flu_row_quality.csv": "ce4663b3e6731449c9e5225bfcd4c10419c020ac2e2926517691d20da5e03427",
+    "seasonal_flu_weekly.csv": "bf840dacd121a7c1637843dda542366982936b982b2faded3c9676a707dd5073"
   },
   "plan": {
     "baseline": "Specimen-weighted positivity within each qualifying historical five-week seasonal window; median across qualifying windows. All baseline weeks end before the target starts and belong to earlier ISO years. ISO week53 maps to week52 only if the historical year lacks53.",
@@ -44,9 +44,9 @@
   "schema_version": 1,
   "status_counts": {
     "available": 34,
-    "insufficient_baseline": 19,
-    "low_testing": 136,
-    "unobserved_week": 227
+    "insufficient_baseline": 18,
+    "low_testing": 132,
+    "unobserved_week": 232
   },
   "surveillance_streams": 8
 }

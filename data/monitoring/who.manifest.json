@@ -19,56 +19,56 @@
     "UKR",
     "YEM"
   ],
-  "fetched_at": "2026-12-06T12:40:44.020378+00:00",
+  "fetched_at": "2026-12-07T12:41:02.248903+00:00",
   "observed_from": "2000-01-03",
   "observed_through": "2026-11-29",
   "projected_through": null,
   "provenance_note": "Publication time may be unavailable; ingestion time is not publication time.",
   "requests": [
     {
-      "fetched_at": "2026-12-06T12:40:38.066997+00:00",
+      "fetched_at": "2026-12-07T12:40:50.953734+00:00",
       "published_at": null,
       "sha256": "a5d14af7ab8b56889bf27aa76049805c1d57d1a3398945b661cbebe3121664b8",
       "url": "https://xmart-api-public.who.int/FLUMART/VIW_FNT?%24filter=COUNTRY_CODE+eq+%27ISR%27+and+ISO_YEAR+ge+2000&%24format=json&%24select=COUNTRY_CODE%2CISO_WEEKSTARTDATE%2CISO_YEAR%2CORIGIN_SOURCE%2CSPEC_PROCESSED_NB%2CINF_ALL%2CINF_A%2CINF_B&%24top=10000&%24skip=0"
     },
     {
-      "fetched_at": "2026-12-06T12:40:38.934919+00:00",
+      "fetched_at": "2026-12-07T12:40:52.256201+00:00",
       "published_at": null,
       "sha256": "0f42ca67735dba8950fbebe52ecc6e693e57d52d31f1e1517219ca343466e600",
       "url": "https://xmart-api-public.who.int/FLUMART/VIW_FNT?%24filter=COUNTRY_CODE+eq+%27PSE%27+and+ISO_YEAR+ge+2000&%24format=json&%24select=COUNTRY_CODE%2CISO_WEEKSTARTDATE%2CISO_YEAR%2CORIGIN_SOURCE%2CSPEC_PROCESSED_NB%2CINF_ALL%2CINF_A%2CINF_B&%24top=10000&%24skip=0"
     },
     {
-      "fetched_at": "2026-12-06T12:40:40.041185+00:00",
+      "fetched_at": "2026-12-07T12:40:54.421737+00:00",
       "published_at": null,
       "sha256": "cd068066e9b7e96dc5ed96888985ed6a08a10a6d912b52c4d3ef90e731e2d280",
       "url": "https://xmart-api-public.who.int/FLUMART/VIW_FNT?%24filter=COUNTRY_CODE+eq+%27LBN%27+and+ISO_YEAR+ge+2000&%24format=json&%24select=COUNTRY_CODE%2CISO_WEEKSTARTDATE%2CISO_YEAR%2CORIGIN_SOURCE%2CSPEC_PROCESSED_NB%2CINF_ALL%2CINF_A%2CINF_B&%24top=10000&%24skip=0"
     },
     {
-      "fetched_at": "2026-12-06T12:40:41.075090+00:00",
+      "fetched_at": "2026-12-07T12:40:56.014783+00:00",
       "published_at": null,
       "sha256": "9190861a1f05728bd4ecf7924abf2d049b79b1967858c07165291117e548de3a",
       "url": "https://xmart-api-public.who.int/FLUMART/VIW_FNT?%24filter=COUNTRY_CODE+eq+%27UKR%27+and+ISO_YEAR+ge+2000&%24format=json&%24select=COUNTRY_CODE%2CISO_WEEKSTARTDATE%2CISO_YEAR%2CORIGIN_SOURCE%2CSPEC_PROCESSED_NB%2CINF_ALL%2CINF_A%2CINF_B&%24top=10000&%24skip=0"
     },
     {
-      "fetched_at": "2026-12-06T12:40:41.478826+00:00",
+      "fetched_at": "2026-12-07T12:40:57.165971+00:00",
       "published_at": null,
       "sha256": "53ef47ac0b6080ea9b39013df8cad1993074483d94a21074cb4e50eca7972a95",
       "url": "https://xmart-api-public.who.int/FLUMART/VIW_FNT?%24filter=COUNTRY_CODE+eq+%27SDN%27+and+ISO_YEAR+ge+2000&%24format=json&%24select=COUNTRY_CODE%2CISO_WEEKSTARTDATE%2CISO_YEAR%2CORIGIN_SOURCE%2CSPEC_PROCESSED_NB%2CINF_ALL%2CINF_A%2CINF_B&%24top=10000&%24skip=0"
     },
     {
-      "fetched_at": "2026-12-06T12:40:42.327334+00:00",
+      "fetched_at": "2026-12-07T12:40:59.111811+00:00",
       "published_at": null,
       "sha256": "999ab271ed30591c80b2a72adb3e9d17d57e88f355072f817b658be46d339920",
       "url": "https://xmart-api-public.who.int/FLUMART/VIW_FNT?%24filter=COUNTRY_CODE+eq+%27ETH%27+and+ISO_YEAR+ge+2000&%24format=json&%24select=COUNTRY_CODE%2CISO_WEEKSTARTDATE%2CISO_YEAR%2CORIGIN_SOURCE%2CSPEC_PROCESSED_NB%2CINF_ALL%2CINF_A%2CINF_B&%24top=10000&%24skip=0"
     },
     {
-      "fetched_at": "2026-12-06T12:40:43.036893+00:00",
+      "fetched_at": "2026-12-07T12:41:00.869441+00:00",
       "published_at": null,
       "sha256": "c1195ac1b576715580c80cbc3a202bfe39d542cab92a7a376da32c2a10686a0c",
       "url": "https://xmart-api-public.who.int/FLUMART/VIW_FNT?%24filter=COUNTRY_CODE+eq+%27SOM%27+and+ISO_YEAR+ge+2000&%24format=json&%24select=COUNTRY_CODE%2CISO_WEEKSTARTDATE%2CISO_YEAR%2CORIGIN_SOURCE%2CSPEC_PROCESSED_NB%2CINF_ALL%2CINF_A%2CINF_B&%24top=10000&%24skip=0"
     },
     {
-      "fetched_at": "2026-12-06T12:40:44.020378+00:00",
+      "fetched_at": "2026-12-07T12:41:02.248903+00:00",
       "published_at": null,
       "sha256": "0903daec41a66c20ce29887aa10192298b6d97fdc3457773b6dd6fad02a46048",
       "url": "https://xmart-api-public.who.int/FLUMART/VIW_FNT?%24filter=COUNTRY_CODE+eq+%27YEM%27+and+ISO_YEAR+ge+2000&%24format=json&%24select=COUNTRY_CODE%2CISO_WEEKSTARTDATE%2CISO_YEAR%2CORIGIN_SOURCE%2CSPEC_PROCESSED_NB%2CINF_ALL%2CINF_A%2CINF_B&%24top=10000&%24skip=0"
@@ -76,6 +76,6 @@
   ],
   "rows": 2827,
   "schema_version": 1,
-  "sha256": "3d134e00b16de03fb11406041321576c6e7287d37b8f2a6092d58b5c42b27cac",
+  "sha256": "44cbdd01baf5d3fe70bae7eb78e02dd29b26f29cd26586c85df01810ab26aef6",
   "source_id": "who"
 }
