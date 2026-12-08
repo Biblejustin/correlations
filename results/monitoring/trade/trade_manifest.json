@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-07T06:46:35.117982-06:00",
+  "as_of": "2026-12-08T06:45:33.071169-06:00",
   "eligible_fits": 6,
   "interpretation": "Historical exploratory associations; repeated shipping exposures and common crisis shocks limit causal interpretation. Official FX may differ from market rates. Pointwise slope intervals are not simultaneous.",
-  "observation_fingerprint": "8ccbc98e0da35bad1d1e2cba4b36e5196de2a17f78eb4ce97171d5b396e7050a",
+  "observation_fingerprint": "47a0aacd0fad65cf24112e0a9ddd1c6294e5aba2eb35aa226ce8c3c4cc663bf0",
   "outputs": {
     "cereal_dependence.csv": {
       "rows": 127,
@@ -26,7 +26,7 @@
     },
     "shipping_monthly.csv": {
       "rows": 285,
-      "sha256": "451b5909e2ab64409fdbdb69f8a5639e12d28243dc2164402b1e138769df6524"
+      "sha256": "51921bafff412b9d33113243907cc654c08dd97859f9786ed8958ca60115c824"
     },
     "trade_food_tests.csv": {
       "rows": 192,
@@ -38,20 +38,20 @@
   "plan_sha256": "869b45de8bca7f9925bfd950d1b5585f135a231e4e3f931ff6623c6d9bab645c",
   "planned_fits": 192,
   "plot_sha256": "29c46a408c2ecb7d578883acaf5ae1820a8bd87d7f6b58bcfe6e9d5180167db8",
-  "report_sha256": "4136df9246799455d69dc36e7bc1900b20c6bfaccaec4da5a1ca7ba2ef530cc6",
+  "report_sha256": "608f1c9f3ad6a5831a12d3d9d6b5c54ccb7c5177e1d27ff5791bd6f06ed81709",
   "schema_version": 1,
   "source_manifests": {
     "climate": {
-      "sha256": "ec27a7de7321d81df6886fd1c4c64922e59dccc582ae45d9a6be05fbe83203d4",
+      "sha256": "1ba9e9ed768f7b50be2c2106ed0d6c92bf821d9407a6b9dd93cfdcd47632317c",
       "snapshot_id": "94800205acb836d4dd64775622bd20e6d67de8b7a09524ca694a49165b07b626"
     },
     "economic": {
-      "sha256": "4ae33413b299062a909dbf651538b9188d1460e2e1fb6ca371a1d66323e34003",
+      "sha256": "2089d28302b6b4ccde6d8de81cf2f53c5f6ebc6dce1a3d10a490e91924a4b1eb",
       "snapshot_id": "0bde0ae751b36fffe7a9b258a363eb856db4d43af6dd94d494fa469177613293"
     },
     "shipping": {
-      "sha256": "39216256fd9e7432122c11701aec7a491f452027507dc0d5428731a1eaad923c",
-      "snapshot_id": "ea679e28184dc1502772aef8d23cf6edb0c2f03c59eedaf2caea72ea1c458449"
+      "sha256": "0f12f4a7c10383f71c2482d351033d7d0f9f5ee27abd31fee9c41f956e6310b1",
+      "snapshot_id": "5a6abaaabe8a85534b972619bd76b5b6ff88af6fb7df345c0d6396c997e0d107"
     }
   }
 }

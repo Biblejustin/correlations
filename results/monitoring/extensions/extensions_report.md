@@ -1,6 +1,6 @@
 # Climate, respiratory and purchasing-power monitors
 
-Reference date: 2026-12-07 (America/Chicago). Exact cutoff: 2026-12-07T06:46:33.066238-06:00.
+Reference date: 2026-12-08 (America/Chicago). Exact cutoff: 2026-12-08T06:45:28.625170-06:00.
 
 Historical exploratory extensions. Source revisions are retained; reference dates do not reconstruct release-time availability. These measures support observation and comparison, not prophetic-fulfillment claims.
 

@@ -18,14 +18,14 @@
     "UKR",
     "YEM"
   ],
-  "fetched_at": "2026-12-07T12:39:40.514837+00:00",
+  "fetched_at": "2026-12-08T12:40:00.419552+00:00",
   "observed_from": "2000-01-01",
   "observed_through": "2025-12-31",
   "projected_through": null,
   "provenance_note": "Publication time may be unavailable; ingestion time is not publication time.",
   "requests": [
     {
-      "fetched_at": "2026-12-07T12:39:40.514837+00:00",
+      "fetched_at": "2026-12-08T12:40:00.419552+00:00",
       "published_at": "Mon, 08 Jun 2026 20:31:08 GMT",
       "sha256": "66910888f5653af42776d2debc1d72fe527559e7f7fc82e69b7c8771467f2d34",
       "url": "https://ucdp.uu.se/downloads/organizedviolencecy/organizedviolencecy-261-csv.zip"
@@ -33,6 +33,6 @@
   ],
   "rows": 728,
   "schema_version": 1,
-  "sha256": "300c9ae3706ec0abf50d3e0a9190ce7da3d4b84da7a0a81163dee6c37e30f74c",
+  "sha256": "c8a2300044cbf2c6dc7b15543054cc3fbdb97583c98995d799f831fe8e486b57",
   "source_id": "ucdp"
 }
