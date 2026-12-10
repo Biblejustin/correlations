@@ -1,0 +1,140 @@
+{
+  "as_of_utc": "2026-12-10T12:41:35.615138",
+  "cereal_definition": {
+    "formula": "100*(imports-exports)/(production+imports-exports), three-year average",
+    "item": "Cereal import dependency ratio (percent) (3-year average)",
+    "item_code": "21035",
+    "method_source": "https://openknowledge.fao.org/3/cc2211en/cc2211en.pdf"
+  },
+  "fao_catalog_entry": {
+    "CompressionFormat": "zip",
+    "Contact": "Food and Agriculture Organization of the United Nations (FAO): Statistics Division (ESS), Food Security and Nutrition Statistics Team",
+    "DatasetCode": "FS",
+    "DatasetDescription": "The Suite of Food Security Indicators presents the core set of food security indicators. Following the recommendation of experts gathered in the Committee on World Food Security (CFS) Round Table on hunger measurement, hosted at FAO headquarters in September 2011, an initial set of indicators aiming to capture various aspects of food insecurity is presented here. The choice of the indicators has been informed by expert judgement and the availability of data with sufficient coverage to enable comparisons across regions and over time. Many of these indicators are produced and published elsewhere by FAO and other international organizations. They are reported here in a single database with the aim of building a wide food security information system. More indicators will be added to this set as more data will become available. Indicators are classified along the four dimensions of food security -- availability, access, utilization and stability.",
+    "DatasetName": "Food Security and Nutrition: Suite of Food Security Indicators",
+    "DateUpdate": "2026-11-23T00:00:00",
+    "Email": "Food-Security-Statistics@fao.org",
+    "FileLocation": "https://bulks-faostat.fao.org/production/Food_Security_Data_E_All_Data_(Normalized).zip",
+    "FileRows": 286185,
+    "FileSize": "2148KB",
+    "FileType": "csv",
+    "Topic": "Varies depending on indicator. In many cases, the target is the total population of countries, sub-regions, regions and the World."
+  },
+  "fx_definition": {
+    "id": "DPANUSLCU",
+    "name": "Official exchange rate, LCU per USD, period average",
+    "source": {
+      "id": "15",
+      "value": "Global Economic Monitor"
+    },
+    "sourceNote": "Official exchange rate refers to the exchange rate determined by national authorities or to the rate determined in the legally sanctioned exchange market. It is calculated as an annual average based on monthly averages (local currency units relative to the U.S. dollar).",
+    "sourceOrganization": "World Bank staff calculations based on Datastream and IMF International Finance Statistics data.",
+    "topics": [
+      {}
+    ],
+    "unit": ""
+  },
+  "fx_response_metadata": {
+    "lastupdated": "2026-12-09",
+    "page": 1,
+    "pages": 1,
+    "per_page": 20000,
+    "sourceid": "15",
+    "total": 980
+  },
+  "inputs": {
+    "countries": {
+      "path": "raw/countries/eb5f5434221e4535ce11474bc35cd0d581127824ae951d06858fb700542b37e5.gz",
+      "sha256": "eb5f5434221e4535ce11474bc35cd0d581127824ae951d06858fb700542b37e5",
+      "source_url": "https://api.worldbank.org/v2/country/ISR;PSE;LBN;UKR;SDN;ETH;SOM;YEM?format=json&per_page=100"
+    },
+    "fao_catalog": {
+      "path": "raw/fao_catalog/3757f7db4d4d009d85ed525f48e41c0674729def7eabe327abb51e9329b2b1e8.gz",
+      "sha256": "3757f7db4d4d009d85ed525f48e41c0674729def7eabe327abb51e9329b2b1e8",
+      "source_url": "https://bulks-faostat.fao.org/production/datasets_E.json"
+    },
+    "food_security": {
+      "path": "raw/food_security/dc5b604debef710317979d563028b13daf2b8a0e1d5b6a9d2761c1001e114a9b.gz",
+      "sha256": "dc5b604debef710317979d563028b13daf2b8a0e1d5b6a9d2761c1001e114a9b",
+      "source_url": "https://bulks-faostat.fao.org/production/Food_Security_Data_E_All_Data_(Normalized).zip"
+    },
+    "fx": {
+      "path": "raw/fx/401615917267a24c3ec0e1a56f807b84154cadecd4305f195f134dbf68a75d2c.gz",
+      "sha256": "401615917267a24c3ec0e1a56f807b84154cadecd4305f195f134dbf68a75d2c",
+      "source_url": "https://api.worldbank.org/v2/country/ISR;PSE;LBN;UKR;SDN;ETH;SOM;YEM/indicator/DPANUSLCU?source=15&date=2015M01:2026M12&format=json&per_page=20000&gapfill=N"
+    },
+    "fx_definition": {
+      "path": "raw/fx_definition/6ae8f1f9d3dbf039b3b86dd84bb26b0a0fefcd2342e8e7dad289e97daa3f1d82.gz",
+      "sha256": "6ae8f1f9d3dbf039b3b86dd84bb26b0a0fefcd2342e8e7dad289e97daa3f1d82",
+      "source_url": "https://api.worldbank.org/v2/indicator/DPANUSLCU?format=json"
+    }
+  },
+  "limitations": [
+    "Official FX does not necessarily represent retail or parallel-market exchange rates. Country/food currency compatibility is separately gated.",
+    "Published monthly FX only; unavailable months never inherit annual or neighboring values.",
+    "Cereal dependence retains three-year windows, negative values and source flags; it is not monthly grain traffic.",
+    "Source snapshots may revise historical estimates. These cutoffs do not reconstruct release-time information."
+  ],
+  "method_version": "official_fx_fao_cereal_v1",
+  "outputs": {
+    "cereal_dependence.csv": {
+      "path": "snapshots/1de1cf2244d5100308a8a2cb134c22a5a6e2156e85c40127ffd6f410eca248ad/cereal_dependence.csv",
+      "rows": 127,
+      "sha256": "6261115e709f5e89aad4317dbd5a80871f00429b639100629526e7917b7bff38"
+    },
+    "coverage.csv": {
+      "path": "snapshots/1de1cf2244d5100308a8a2cb134c22a5a6e2156e85c40127ffd6f410eca248ad/coverage.csv",
+      "rows": 16,
+      "sha256": "a59bc41ef6f2ed7f7191c861bbfcc637d7e55342a3cff68c4ed2488ef037fdea"
+    },
+    "official_fx_monthly.csv": {
+      "path": "snapshots/1de1cf2244d5100308a8a2cb134c22a5a6e2156e85c40127ffd6f410eca248ad/official_fx_monthly.csv",
+      "rows": 980,
+      "sha256": "db35251769250a689d3c113cb753889872e39124e4c8777dbec9ef5dc2139d34"
+    }
+  },
+  "requests": [
+    {
+      "fetched_at": "2026-12-10T12:41:35.914756+00:00",
+      "published_at": "Thu, 10 Dec 2026 12:41:35 GMT",
+      "sha256": "6ae8f1f9d3dbf039b3b86dd84bb26b0a0fefcd2342e8e7dad289e97daa3f1d82",
+      "url": "https://api.worldbank.org/v2/indicator/DPANUSLCU?format=json"
+    },
+    {
+      "fetched_at": "2026-12-10T12:41:36.718018+00:00",
+      "published_at": "Thu, 10 Dec 2026 12:41:36 GMT",
+      "sha256": "eb5f5434221e4535ce11474bc35cd0d581127824ae951d06858fb700542b37e5",
+      "url": "https://api.worldbank.org/v2/country/ISR;PSE;LBN;UKR;SDN;ETH;SOM;YEM?format=json&per_page=100"
+    },
+    {
+      "fetched_at": "2026-12-10T12:41:36.898369+00:00",
+      "published_at": "Mon, 23 Nov 2026 10:39:59 GMT",
+      "sha256": "dc5b604debef710317979d563028b13daf2b8a0e1d5b6a9d2761c1001e114a9b",
+      "url": "https://bulks-faostat.fao.org/production/Food_Security_Data_E_All_Data_(Normalized).zip"
+    },
+    {
+      "fetched_at": "2026-12-10T12:41:36.918333+00:00",
+      "published_at": "Wed, 09 Dec 2026 08:59:40 GMT",
+      "sha256": "3757f7db4d4d009d85ed525f48e41c0674729def7eabe327abb51e9329b2b1e8",
+      "url": "https://bulks-faostat.fao.org/production/datasets_E.json"
+    },
+    {
+      "fetched_at": "2026-12-10T12:41:37.509120+00:00",
+      "published_at": "Thu, 10 Dec 2026 12:41:37 GMT",
+      "sha256": "401615917267a24c3ec0e1a56f807b84154cadecd4305f195f134dbf68a75d2c",
+      "url": "https://api.worldbank.org/v2/country/ISR;PSE;LBN;UKR;SDN;ETH;SOM;YEM/indicator/DPANUSLCU?source=15&date=2015M01:2026M12&format=json&per_page=20000&gapfill=N"
+    }
+  ],
+  "schema_version": 1,
+  "snapshot_id": "1de1cf2244d5100308a8a2cb134c22a5a6e2156e85c40127ffd6f410eca248ad",
+  "territory_codes": {
+    "ETH": "231",
+    "ISR": "376",
+    "LBN": "422",
+    "PSE": "275",
+    "SDN": "729",
+    "SOM": "706",
+    "UKR": "804",
+    "YEM": "887"
+  }
+}
