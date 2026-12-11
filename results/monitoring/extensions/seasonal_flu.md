@@ -3,7 +3,7 @@
 | Country / stream | Expected ISO week | Tested | Positivity | Seasonal baseline | Difference | Status |
 |---|---|---:|---:|---:|---:|---|
 | ETH / 53b5453d | 2026-W48 | — | — | 15.6% | — | unobserved week |
-| ISR / 3007b668 | 2026-W48 | — | — | — | — | unobserved week |
+| ISR / 3007b668 | 2026-W48 | 63 | — | — | — | low testing; provisional |
 | LBN / 3c1f8d84 | 2026-W48 | 20 | — | — | — | low testing; provisional |
 | PSE / 877a128d | 2026-W48 | — | — | — | — | unobserved week |
 | SDN / 64ca22ca | 2026-W48 | — | — | — | — | unobserved week |

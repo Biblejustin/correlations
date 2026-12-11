@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-11",
   "config": {
     "schema_version": 1,
     "countries": [
@@ -30,8 +30,8 @@
     "notes": "Fixed pilot geography, not a representative global sample. Observations remain separate by source, unit and survey scope. Existing historical data are exploratory; no prophetic fulfillment score."
   },
   "n_permutations": 1999,
-  "input_observation_rows": 111060,
-  "observation_table_fingerprint": "e0dd15a4e1eedde5a7b54a7535d1a28dcc8f3da1c13348858fe1b6b903250a09",
+  "input_observation_rows": 111062,
+  "observation_table_fingerprint": "1b084a921a9baf725923568e33a8db5022fac81fb55d80122a552b1130db8e9f",
   "annual_panel_rows": 2661,
   "registered_lag_tests": 72,
   "estimable_lag_tests": 18,

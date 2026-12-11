@@ -1,6 +1,6 @@
 # Regional monitoring
 
-Generated 2026-12-10. Fixed pilot: ISR, PSE, LBN, UKR, SDN, ETH, SOM, YEM.
+Generated 2026-12-11. Fixed pilot: ISR, PSE, LBN, UKR, SDN, ETH, SOM, YEM.
 
 Observed dates, source coverage and projections remain separate. This is a research monitor, not a prophetic fulfillment score.
 
@@ -12,7 +12,7 @@ Observed dates, source coverage and projections remain separate. This is a resea
 | unhcr | 624 | 2025-12-31 | — |
 | vdem | 208 | 2025-12-31 | — |
 | wfp | 105,817 | 2026-10-31 | — |
-| who | 2,830 | 2026-12-06 | — |
+| who | 2,832 | 2026-12-06 | — |
 | worldbank | 208 | 2025-12-31 | — |
 
 ## Food security: latest current assessment
@@ -64,7 +64,7 @@ IDMC annual GIDD export via HDX. Flows count displacement movements; one person 
 
 | Country | Observed week | Influenza-positive specimens | Specimens tested | Positivity |
 |---|---|---:|---:|---:|
-| ISR | 2026-11-16–2026-11-22 | 23 | 69 | 33.3% |
+| ISR | 2026-11-23–2026-11-29 | 24 | 63 | 38.1% |
 | PSE | 2026-03-16–2026-03-22 | 1 | 26 | 3.8% |
 | LBN | 2026-11-30–2026-12-06 | 32 | 82 | 39.0% |
 | UKR | 2026-11-16–2026-11-22 | 5 | 77 | 6.5% |
@@ -145,7 +145,7 @@ Religious freedom source PSE refers to West Bank; excluded from the combined-ter
 
 ## Israel crop and water observations
 
-Kinneret latest observation: **-213.655 m**, 2026-12-09; 11,419 measurements. Source dates/gaps retained; 10,596 unobserved dates inside catalog span. [Official measurements](https://data.gov.il/api/3/action/datastore_search?resource_id=2de7b543-e13d-4e7e-b4c8-56071bc4d3c8).
+Kinneret latest observation: **-213.650 m**, 2026-12-10; 11,420 measurements. Source dates/gaps retained; 10,596 unobserved dates inside catalog span. [Official measurements](https://data.gov.il/api/3/action/datastore_search?resource_id=2de7b543-e13d-4e7e-b4c8-56071bc4d3c8).
 Historical rainfall remains CRU TS4.08 through complete rain year 2023; current rainfall not integrated. Lake level also responds to pumping/transfers/evaporation.
 
 | Wheat outcome × total rain, 1991–2023 | n | r | HAC q, full 30-test follow-up |
