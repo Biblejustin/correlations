@@ -19,14 +19,14 @@
     "UKR",
     "YEM"
   ],
-  "fetched_at": "2026-12-11T12:41:17.336138+00:00",
+  "fetched_at": "2026-12-12T12:40:56.064981+00:00",
   "observed_from": "2000-01-01",
   "observed_through": "2025-12-31",
   "projected_through": null,
   "provenance_note": "Publication time may be unavailable; ingestion time is not publication time.",
   "requests": [
     {
-      "fetched_at": "2026-12-11T12:41:17.336138+00:00",
+      "fetched_at": "2026-12-12T12:40:56.064981+00:00",
       "published_at": "Mon, 16 Mar 2026 14:06:39 GMT",
       "sha256": "9055455c4adacd1ad9e78f1a7f3ac0768bdf26992e7651c0602a43ca7bdd4506",
       "url": "https://www.v-dem.net/media/datasets/V-Dem-CY-Core-v16_csv.zip"
@@ -34,6 +34,6 @@
   ],
   "rows": 208,
   "schema_version": 1,
-  "sha256": "89e8964220ddb51a65430d7064733be51c625d4d29dc79946c46de172a24db0a",
+  "sha256": "318b86681cfe6f1b1b13118636dac6269a486ab633864759096b2ca472e87845",
   "source_id": "religion"
 }

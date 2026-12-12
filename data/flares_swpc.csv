@@ -454,3 +454,7 @@ swpc:2026-12-11T00:10:00+00:00,2026-12-11T00:10:00+00:00,2026-12-11T00:18:00+00:
 swpc:2026-12-11T02:19:00+00:00,2026-12-11T02:19:00+00:00,2026-12-11T02:24:00+00:00,2026-12-11,B7.0,18,https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json
 swpc:2026-12-11T02:27:00+00:00,2026-12-11T02:27:00+00:00,2026-12-11T02:34:00+00:00,2026-12-11,B7.9,18,https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json
 swpc:2026-12-11T08:06:00+00:00,2026-12-11T08:06:00+00:00,2026-12-11T08:17:00+00:00,2026-12-11,C1.1,18,https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json
+swpc:2026-12-11T12:59:00+00:00,2026-12-11T12:59:00+00:00,2026-12-11T13:06:00+00:00,2026-12-11,C1.1,18,https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json
+swpc:2026-12-11T19:12:00+00:00,2026-12-11T19:12:00+00:00,2026-12-11T19:16:00+00:00,2026-12-11,B5.8,18,https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json
+swpc:2026-12-12T00:08:00+00:00,2026-12-12T00:08:00+00:00,2026-12-12T00:35:00+00:00,2026-12-12,C9.7,18,https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json
+swpc:2026-12-12T12:24:00+00:00,2026-12-12T12:24:00+00:00,2026-12-12T12:30:00+00:00,2026-12-12,B5.5,18,https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json

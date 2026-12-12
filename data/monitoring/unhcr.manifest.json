@@ -19,44 +19,44 @@
     "UKR",
     "YEM"
   ],
-  "fetched_at": "2026-12-11T12:40:16.121554+00:00",
+  "fetched_at": "2026-12-12T12:39:55.025066+00:00",
   "observed_from": "2000-01-01",
   "observed_through": "2025-12-31",
   "projected_through": null,
   "provenance_note": "Publication time may be unavailable; ingestion time is not publication time.",
   "requests": [
     {
-      "fetched_at": "2026-12-11T12:40:06.316305+00:00",
+      "fetched_at": "2026-12-12T12:39:45.210712+00:00",
       "published_at": null,
       "sha256": "49fa4ed2e9fb7e4805da50c7410673314dabaefe1ae8736a72936b20509cc731",
       "url": "https://api.unhcr.org/population/v1/population/?yearFrom=2000&yearTo=2025&coo_all=true&page=1&limit=1000"
     },
     {
-      "fetched_at": "2026-12-11T12:40:08.472656+00:00",
+      "fetched_at": "2026-12-12T12:39:47.285028+00:00",
       "published_at": null,
       "sha256": "63681e7568901a5f7eb0e12ca12f9a1e84deee3ae8fe9d813e523ed88a7e8dbf",
       "url": "https://api.unhcr.org/population/v1/population/?yearFrom=2000&yearTo=2025&coo_all=true&page=2&limit=1000"
     },
     {
-      "fetched_at": "2026-12-11T12:40:10.335248+00:00",
+      "fetched_at": "2026-12-12T12:39:49.170926+00:00",
       "published_at": null,
       "sha256": "91f545db28759377877acb2ebd549d88827fc4d4cc40e0c489c5c2225344b9d9",
       "url": "https://api.unhcr.org/population/v1/population/?yearFrom=2000&yearTo=2025&coo_all=true&page=3&limit=1000"
     },
     {
-      "fetched_at": "2026-12-11T12:40:12.282182+00:00",
+      "fetched_at": "2026-12-12T12:39:51.027788+00:00",
       "published_at": null,
       "sha256": "6b418fed05b9cd1df18c86776f654054d5d9da5a1621a4144baa48bcd7686f5e",
       "url": "https://api.unhcr.org/population/v1/population/?yearFrom=2000&yearTo=2025&coo_all=true&page=4&limit=1000"
     },
     {
-      "fetched_at": "2026-12-11T12:40:14.207850+00:00",
+      "fetched_at": "2026-12-12T12:39:52.930239+00:00",
       "published_at": null,
       "sha256": "900d6e59cebb5be6e7ca15afde73f60f3de5147cff7b29ef205e4b594c195bf7",
       "url": "https://api.unhcr.org/population/v1/population/?yearFrom=2000&yearTo=2025&coo_all=true&page=5&limit=1000"
     },
     {
-      "fetched_at": "2026-12-11T12:40:16.121554+00:00",
+      "fetched_at": "2026-12-12T12:39:55.025066+00:00",
       "published_at": null,
       "sha256": "e9afb83e253075a571fb8796edad1fc81ebb5ddb21e7e0ac1762812920dca25f",
       "url": "https://api.unhcr.org/population/v1/population/?yearFrom=2000&yearTo=2025&coo_all=true&page=6&limit=1000"
@@ -64,6 +64,6 @@
   ],
   "rows": 624,
   "schema_version": 1,
-  "sha256": "e5d36cb6ce0c75bac2d5e985f2edbbd2255f399132bc96c8e96b6109b9e42082",
+  "sha256": "5efb31db1e536309204e8a306b25533a5fc57c752b53384ad9b793cf07147c20",
   "source_id": "unhcr"
 }

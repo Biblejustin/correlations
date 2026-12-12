@@ -17,7 +17,7 @@
     "SOM",
     "YEM"
   ],
-  "fetched_at": "2026-12-11T12:40:19.863225+00:00",
+  "fetched_at": "2026-12-12T12:39:56.173768+00:00",
   "history": {
     "accepted_periods": 99,
     "geographic_comparability_verified": false,
@@ -111,13 +111,13 @@
     ],
     "requests": [
       {
-        "fetched_at": "2026-12-11T12:40:16.475377+00:00",
+        "fetched_at": "2026-12-12T12:39:55.322775+00:00",
         "published_at": null,
-        "sha256": "dfb1149e9cf95a1ff16dfd2a07aa5deb1140b3f0b8d0166a5300ea1a6d9cb80c",
+        "sha256": "e2d5c032c24da3a35611d7cd48db3d7915b48ceaf5c8e5caa4b57fa80ac94744",
         "url": "https://data.humdata.org/api/3/action/package_show?id=global-acute-food-insecurity-country-data"
       },
       {
-        "fetched_at": "2026-12-11T12:40:19.863225+00:00",
+        "fetched_at": "2026-12-12T12:39:56.173768+00:00",
         "published_at": "Tue, 08 Dec 2026 12:01:43 GMT",
         "sha256": "09a9d51b196b7f1d1e086cf5c9704b3b2acf4c4dcf95b3a1ccf53758ec53b074",
         "url": "https://data.humdata.org/dataset/7a7e7428-b8d7-4d2e-91d3-19100500e016/resource/23d51849-5926-422c-a58a-f9bd68088f20/download/ipc_global_national_long.csv"
@@ -134,13 +134,13 @@
   "provenance_note": "Publication time may be unavailable; ingestion time is not publication time.",
   "requests": [
     {
-      "fetched_at": "2026-12-11T12:40:16.475377+00:00",
+      "fetched_at": "2026-12-12T12:39:55.322775+00:00",
       "published_at": null,
-      "sha256": "dfb1149e9cf95a1ff16dfd2a07aa5deb1140b3f0b8d0166a5300ea1a6d9cb80c",
+      "sha256": "e2d5c032c24da3a35611d7cd48db3d7915b48ceaf5c8e5caa4b57fa80ac94744",
       "url": "https://data.humdata.org/api/3/action/package_show?id=global-acute-food-insecurity-country-data"
     },
     {
-      "fetched_at": "2026-12-11T12:40:19.863225+00:00",
+      "fetched_at": "2026-12-12T12:39:56.173768+00:00",
       "published_at": "Tue, 08 Dec 2026 12:01:43 GMT",
       "sha256": "09a9d51b196b7f1d1e086cf5c9704b3b2acf4c4dcf95b3a1ccf53758ec53b074",
       "url": "https://data.humdata.org/dataset/7a7e7428-b8d7-4d2e-91d3-19100500e016/resource/23d51849-5926-422c-a58a-f9bd68088f20/download/ipc_global_national_long.csv"
@@ -148,6 +148,6 @@
   ],
   "rows": 404,
   "schema_version": 1,
-  "sha256": "453ce643ce13fb3ec135e0595d7aac552359b55256e0a3256b4cd72d0e727f4e",
+  "sha256": "5ef041cc60829ecbd18ef59eeda3ec952870238d327cb6e93e58a03603eb8a38",
   "source_id": "ipc"
 }

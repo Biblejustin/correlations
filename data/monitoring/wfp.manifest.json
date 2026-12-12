@@ -18,92 +18,92 @@
     "UKR",
     "YEM"
   ],
-  "fetched_at": "2026-12-11T12:40:54.287519+00:00",
+  "fetched_at": "2026-12-12T12:40:30.902197+00:00",
   "observed_from": "2000-01-01",
   "observed_through": "2026-10-31",
   "projected_through": null,
   "provenance_note": "Publication time may be unavailable; ingestion time is not publication time.",
   "requests": [
     {
-      "fetched_at": "2026-12-11T12:40:20.656199+00:00",
+      "fetched_at": "2026-12-12T12:39:56.848780+00:00",
       "published_at": null,
-      "sha256": "95476efb77bc074c982c96d6677caef2391ceb9465ba949b0ab91c1627c819ba",
+      "sha256": "cead65c06f85897df8044a73217617d007fac17d0afd6348aae6c20123beccf2",
       "url": "https://data.humdata.org/api/3/action/package_show?id=wfp-food-prices-for-state-of-palestine"
     },
     {
-      "fetched_at": "2026-12-11T12:40:21.547160+00:00",
+      "fetched_at": "2026-12-12T12:39:57.689729+00:00",
       "published_at": "Sun, 22 Nov 2026 09:09:20 GMT",
       "sha256": "042befba771be474f826cd62a3da9346362b5bb84ba4102850d2efca1f0d60c5",
       "url": "https://data.humdata.org/dataset/7d06b059-5831-4101-aa68-6d9123ad65b7/resource/b82509ec-d48e-41d7-b376-af51c7f66737/download/wfp_food_prices_pse.csv"
     },
     {
-      "fetched_at": "2026-12-11T12:40:23.249857+00:00",
+      "fetched_at": "2026-12-12T12:39:59.418742+00:00",
       "published_at": null,
-      "sha256": "a7bf693c512ce44cbc092945b8ae61e9569008c134c0eddfc0b93ddce8bd76db",
+      "sha256": "93a2fbf91b6253050f6318c0a2617b7ea76c3e83e27964b63823f2122ba8675b",
       "url": "https://data.humdata.org/api/3/action/package_show?id=wfp-food-prices-for-lebanon"
     },
     {
-      "fetched_at": "2026-12-11T12:40:24.174559+00:00",
+      "fetched_at": "2026-12-12T12:40:00.012991+00:00",
       "published_at": "Sun, 18 Oct 2026 18:44:33 GMT",
       "sha256": "23b2c20ef22494989c68c065117e4ccfc592d8f2b20d1a6a3c67e79c06683f20",
       "url": "https://data.humdata.org/dataset/db0b4fb1-ce11-458e-94e0-3342365a117a/resource/772bc34e-1327-4ada-b2eb-e72020a546f2/download/wfp_food_prices_lbn.csv"
     },
     {
-      "fetched_at": "2026-12-11T12:40:25.498864+00:00",
+      "fetched_at": "2026-12-12T12:40:01.366202+00:00",
       "published_at": null,
-      "sha256": "96fd8a225f217a9cc23e6aa486f2f4ce4d24ccc59f0d9326d0c66f91765107a0",
+      "sha256": "839fc3b4563d2e34cc1b916d843e6e433f9ed9819907c6ab2cab54b869327852",
       "url": "https://data.humdata.org/api/3/action/package_show?id=wfp-food-prices-for-ukraine"
     },
     {
-      "fetched_at": "2026-12-11T12:40:26.261768+00:00",
+      "fetched_at": "2026-12-12T12:40:02.579190+00:00",
       "published_at": "Sun, 22 Nov 2026 09:26:03 GMT",
       "sha256": "34ee7c8f3e91caffd565a9b8d2c4227f36109703c54d998497e8affc8127014d",
       "url": "https://data.humdata.org/dataset/9b95de1b-d4e9-4c81-b2bb-db35bd9620e8/resource/1730560f-8e9f-4999-bec8-72118ac0ee5f/download/wfp_food_prices_ukr.csv"
     },
     {
-      "fetched_at": "2026-12-11T12:40:32.801854+00:00",
+      "fetched_at": "2026-12-12T12:40:09.224090+00:00",
       "published_at": null,
-      "sha256": "5a7b6b7a71b5ae1d31b9e42eda79baea5737b3b840dd118d329e07a0f5339964",
+      "sha256": "71edf8bee19594ad3510d8c3cadeacaef3810b9aa1b4a08f8e80995f582439fa",
       "url": "https://data.humdata.org/api/3/action/package_show?id=wfp-food-prices-for-sudan"
     },
     {
-      "fetched_at": "2026-12-11T12:40:33.684849+00:00",
+      "fetched_at": "2026-12-12T12:40:09.912190+00:00",
       "published_at": "Sun, 15 Nov 2026 09:05:19 GMT",
       "sha256": "2cd174ed90449a2c8d262fcf64493581cb6657191413f5aa853eac00adcf6dd0",
       "url": "https://data.humdata.org/dataset/369e003b-f0af-4e48-99d7-34fc85b44635/resource/8fea18b2-615f-4af5-9bd5-85cc31a25ffd/download/wfp_food_prices_sdn.csv"
     },
     {
-      "fetched_at": "2026-12-11T12:40:36.793730+00:00",
+      "fetched_at": "2026-12-12T12:40:12.836866+00:00",
       "published_at": null,
-      "sha256": "e6b8759281dd55056f0028dc3d81cceec76a335b2216329ccafbf114866aa7cc",
+      "sha256": "a7bdcd0f684f77ae9c88177555c91b6f453971bd6eeee821bb3da5e41ae8383b",
       "url": "https://data.humdata.org/api/3/action/package_show?id=wfp-food-prices-for-ethiopia"
     },
     {
-      "fetched_at": "2026-12-11T12:40:37.649555+00:00",
+      "fetched_at": "2026-12-12T12:40:14.581326+00:00",
       "published_at": "Mon, 02 Nov 2026 12:53:36 GMT",
       "sha256": "22df31f0f8feeb960baff7aa8addb97c349fe20568f997e12ae660780ae4fc5f",
       "url": "https://data.humdata.org/dataset/2e4f1922-e446-4b57-a98a-d0e2d5e34afa/resource/87bac18e-f3aa-4b29-8cf8-76763e823dc5/download/wfp_food_prices_eth.csv"
     },
     {
-      "fetched_at": "2026-12-11T12:40:48.266600+00:00",
+      "fetched_at": "2026-12-12T12:40:24.587272+00:00",
       "published_at": null,
-      "sha256": "300657b42d1b0d98cdb0db3bcf7e38371ab831b10fc91cf3c22394f2d9370b25",
+      "sha256": "a2f7567ce12896542299f7d24255220143b28c952b89d7e49431e42bf43112ee",
       "url": "https://data.humdata.org/api/3/action/package_show?id=wfp-food-prices-for-somalia"
     },
     {
-      "fetched_at": "2026-12-11T12:40:49.223367+00:00",
+      "fetched_at": "2026-12-12T12:40:25.521455+00:00",
       "published_at": "Sun, 22 Nov 2026 09:17:00 GMT",
       "sha256": "550490421f33c807a826c1a0c7a973ad0c0ad80e8df6e15b11e16515cf6f2a59",
       "url": "https://data.humdata.org/dataset/26727d1b-af49-4323-9215-c2ac479abb87/resource/39614bfb-0f9c-4800-8997-e68e41a38ced/download/wfp_food_prices_som.csv"
     },
     {
-      "fetched_at": "2026-12-11T12:40:53.444995+00:00",
+      "fetched_at": "2026-12-12T12:40:29.947796+00:00",
       "published_at": null,
-      "sha256": "0f1dce4792c5967897103adaf584445ab3dc621a87aee9121d9d0b03edac9634",
+      "sha256": "ac6a6d16c9cab554084d796867e438afc830036495dfaf43b6751eefa99bf9c3",
       "url": "https://data.humdata.org/api/3/action/package_show?id=wfp-food-prices-for-yemen"
     },
     {
-      "fetched_at": "2026-12-11T12:40:54.287519+00:00",
+      "fetched_at": "2026-12-12T12:40:30.902197+00:00",
       "published_at": "Thu, 05 Nov 2026 21:37:08 GMT",
       "sha256": "72fcc7b24e3427716bf731d9dd768ba8fe62e55f10c9486b6812924c840bcd4e",
       "url": "https://data.humdata.org/dataset/98574e10-6866-4f13-a2b1-3c8312801af5/resource/2f0c1d18-d42d-4e43-b928-1bd1fc7f6c90/download/wfp_food_prices_yem.csv"
@@ -111,6 +111,6 @@
   ],
   "rows": 105817,
   "schema_version": 1,
-  "sha256": "efd65941bdf7bc4cafd3c3b366e835be1ac843599b1f36b5eb7a922d1d200129",
+  "sha256": "a461efbb4f1ac87b2c31a286ba70743cddb1842f60eb92f319525e6cac85be13",
   "source_id": "wfp"
 }
