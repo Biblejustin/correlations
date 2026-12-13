@@ -1,7 +1,7 @@
 {
-  "as_of_utc": "2026-12-12T12:47:11.492504+00:00",
+  "as_of_utc": "2026-12-13T12:46:38.551193+00:00",
   "design_fixed_at_utc": "2026-09-06T02:29:50Z",
-  "input_rows": 111062,
+  "input_rows": 111838,
   "latest_expected_week_end": "2026-11-29",
   "latest_expected_week_start": "2026-11-23",
   "limitations": [

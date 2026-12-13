@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-12T12:41:20.936587+00:00",
+  "as_of_utc": "2026-12-13T12:42:49.102025+00:00",
   "chokepoints": {
     "chokepoint1": [
       "Suez Canal",
@@ -20,22 +20,22 @@
     "https://www.arcgis.com/sharing/rest/content/items/3da2b9ca97684916b75c4013f95d18ab?f=json",
     "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025093-print-pdf.pdf"
   ],
-  "fetched_at": "2026-12-12T12:41:22.924789+00:00",
+  "fetched_at": "2026-12-13T12:42:51.217696+00:00",
   "implementation_sha256": "f58a597323cfc5f51996af208848c3ca1006e80ea2096299c0b7df82a1e42599",
   "inputs": [
     {
-      "fetched_at": "2026-12-12T12:41:21.213139+00:00",
+      "fetched_at": "2026-12-13T12:42:49.398570+00:00",
       "name": "item",
       "params": {
         "f": "json"
       },
-      "path": "raw/9185dae6851c0e2ad5f53de65c2a53e1b93630f08cdf95195d40ebb26e14d622.json.gz",
+      "path": "raw/d741c0fbc827b7b63db86390a2c982e711bc0da57759e8f1503c902b2ca940d6.json.gz",
       "published_at": null,
-      "sha256": "9185dae6851c0e2ad5f53de65c2a53e1b93630f08cdf95195d40ebb26e14d622",
+      "sha256": "d741c0fbc827b7b63db86390a2c982e711bc0da57759e8f1503c902b2ca940d6",
       "url": "https://www.arcgis.com/sharing/rest/content/items/3da2b9ca97684916b75c4013f95d18ab"
     },
     {
-      "fetched_at": "2026-12-12T12:41:21.272660+00:00",
+      "fetched_at": "2026-12-13T12:42:49.500897+00:00",
       "name": "service",
       "params": {
         "f": "json"
@@ -46,7 +46,7 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer"
     },
     {
-      "fetched_at": "2026-12-12T12:41:21.283066+00:00",
+      "fetched_at": "2026-12-13T12:42:49.507326+00:00",
       "name": "layer_before",
       "params": {
         "f": "json"
@@ -57,12 +57,12 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
     },
     {
-      "fetched_at": "2026-12-12T12:41:21.425268+00:00",
+      "fetched_at": "2026-12-13T12:42:49.630478+00:00",
       "name": "count_before",
       "params": {
         "f": "json",
         "returnCountOnly": "true",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/e1108b9c89be26d827b75ea2e54cefea076163b5e894cdc74ae365a153219828.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -70,12 +70,12 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:21.569360+00:00",
+      "fetched_at": "2026-12-13T12:42:49.813275+00:00",
       "name": "ids_before",
       "params": {
         "f": "json",
         "returnIdsOnly": "true",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/8c058789b7016536861302441ff0be0530f7b3a3f95948fc57f1ad4a557d996a.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -83,7 +83,7 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:21.703122+00:00",
+      "fetched_at": "2026-12-13T12:42:49.946000+00:00",
       "name": "page_0",
       "params": {
         "f": "json",
@@ -92,7 +92,7 @@
         "resultOffset": 0,
         "resultRecordCount": 1000,
         "returnGeometry": "false",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/79b8f1721465b18131f988626e9c57e9e6af2c9f86d02fccfc053ecc70b79084.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -100,7 +100,7 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:21.844503+00:00",
+      "fetched_at": "2026-12-13T12:42:50.080974+00:00",
       "name": "page_1000",
       "params": {
         "f": "json",
@@ -109,7 +109,7 @@
         "resultOffset": 1000,
         "resultRecordCount": 1000,
         "returnGeometry": "false",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/0297ac7436b71791f03ed408b90329f0c14e8eb1e9f74e473d0ff74ab3fd390d.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -117,7 +117,7 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:21.982517+00:00",
+      "fetched_at": "2026-12-13T12:42:50.218286+00:00",
       "name": "page_2000",
       "params": {
         "f": "json",
@@ -126,7 +126,7 @@
         "resultOffset": 2000,
         "resultRecordCount": 1000,
         "returnGeometry": "false",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/90811e026e179ca875fd6512d79f235b1acf00b317b4aed22acd930184a81bd8.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -134,7 +134,7 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:22.121859+00:00",
+      "fetched_at": "2026-12-13T12:42:50.364481+00:00",
       "name": "page_3000",
       "params": {
         "f": "json",
@@ -143,7 +143,7 @@
         "resultOffset": 3000,
         "resultRecordCount": 1000,
         "returnGeometry": "false",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/e499b3f0ed7406bbb3829872e5f5c15a79ee602282211105387e2c47f184e69d.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -151,7 +151,7 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:22.278340+00:00",
+      "fetched_at": "2026-12-13T12:42:50.512809+00:00",
       "name": "page_4000",
       "params": {
         "f": "json",
@@ -160,7 +160,7 @@
         "resultOffset": 4000,
         "resultRecordCount": 1000,
         "returnGeometry": "false",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/5f97bc092844e1b86773e8dfa55ee2b43c4a3fcda65b7e4493263e8c35d51269.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -168,7 +168,7 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:22.422839+00:00",
+      "fetched_at": "2026-12-13T12:42:50.662582+00:00",
       "name": "page_5000",
       "params": {
         "f": "json",
@@ -177,7 +177,7 @@
         "resultOffset": 5000,
         "resultRecordCount": 1000,
         "returnGeometry": "false",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/aa60e0f96f2048ba84395382b1633d144ad4af7a2084722a9ceef6a7698219f4.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -185,7 +185,7 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:22.563248+00:00",
+      "fetched_at": "2026-12-13T12:42:50.796766+00:00",
       "name": "page_6000",
       "params": {
         "f": "json",
@@ -194,7 +194,7 @@
         "resultOffset": 6000,
         "resultRecordCount": 1000,
         "returnGeometry": "false",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/2c85d431bfee19cebfec73d465c1a309f8dc4b71dd415dbec8da4279ca3b350a.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -202,7 +202,7 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:22.704501+00:00",
+      "fetched_at": "2026-12-13T12:42:50.946537+00:00",
       "name": "page_7000",
       "params": {
         "f": "json",
@@ -211,7 +211,7 @@
         "resultOffset": 7000,
         "resultRecordCount": 1000,
         "returnGeometry": "false",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/d10ac959b7c499de50710fa6fbd1e9aead7827c4ca4122c32dcbb52c274bc748.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -219,7 +219,7 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:22.888875+00:00",
+      "fetched_at": "2026-12-13T12:42:51.185862+00:00",
       "name": "page_8000",
       "params": {
         "f": "json",
@@ -228,7 +228,7 @@
         "resultOffset": 8000,
         "resultRecordCount": 1000,
         "returnGeometry": "false",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/4e197b4c78f8aaa734d2a5babf0c6ed422f83a8f1f2addb94aac592c75a106c2.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -236,12 +236,12 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:22.903541+00:00",
+      "fetched_at": "2026-12-13T12:42:51.199969+00:00",
       "name": "ids_after",
       "params": {
         "f": "json",
         "returnIdsOnly": "true",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/8c058789b7016536861302441ff0be0530f7b3a3f95948fc57f1ad4a557d996a.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -249,12 +249,12 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:22.916056+00:00",
+      "fetched_at": "2026-12-13T12:42:51.212023+00:00",
       "name": "count_after",
       "params": {
         "f": "json",
         "returnCountOnly": "true",
-        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'"
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'"
       },
       "path": "raw/e1108b9c89be26d827b75ea2e54cefea076163b5e894cdc74ae365a153219828.json.gz",
       "published_at": "Tue, 08 Dec 2026 13:18:09 GMT",
@@ -262,7 +262,7 @@
       "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
     },
     {
-      "fetched_at": "2026-12-12T12:41:22.924789+00:00",
+      "fetched_at": "2026-12-13T12:42:51.217696+00:00",
       "name": "layer_after",
       "params": {
         "f": "json"
@@ -284,20 +284,20 @@
   ],
   "outputs": {
     "coverage.csv": {
-      "path": "snapshots/eab920fce7cdc3f2fd6ac78959a83fbb895562ff142a4f0df911e6ea78d788ae/coverage.csv",
+      "path": "snapshots/df79353e9cb325ca6a2ca06bf5edfc72095143081fe782371402dd584bb1c1a0/coverage.csv",
       "rows": 3,
-      "sha256": "cf597747bcd8d25cb9123c8d26812c95555e1b671a7b294a8b665766af3efcc2"
+      "sha256": "83d6d9c65b3f8559a8658f3a26a90cda279d4511bb1b9dd9f2acda29631607e7"
     },
     "daily.csv": {
-      "path": "snapshots/eab920fce7cdc3f2fd6ac78959a83fbb895562ff142a4f0df911e6ea78d788ae/daily.csv",
-      "rows": 8709,
-      "sha256": "9ef8a50d06ccbca62205e9b338207bd7d30b565760cad6cf9cf93e83a1067d5e"
+      "path": "snapshots/df79353e9cb325ca6a2ca06bf5edfc72095143081fe782371402dd584bb1c1a0/daily.csv",
+      "rows": 8712,
+      "sha256": "a1deae8607cba351b51582e9bc1f9143b95221fd21d9437c3a3cb54f0e65ebbc"
     }
   },
-  "previous_snapshot_id": "2d7ed4a17ef98e2554ad52f279216831c6d7852760ca10318a491fce2d0619e1",
+  "previous_snapshot_id": "eab920fce7cdc3f2fd6ac78959a83fbb895562ff142a4f0df911e6ea78d788ae",
   "reporting_lag_days": 7,
   "schema_version": 1,
-  "snapshot_id": "eab920fce7cdc3f2fd6ac78959a83fbb895562ff142a4f0df911e6ea78d788ae",
+  "snapshot_id": "df79353e9cb325ca6a2ca06bf5edfc72095143081fe782371402dd584bb1c1a0",
   "source": {
     "editing_info": {
       "dataLastEditDate": 1796735889152,
@@ -330,7 +330,7 @@
     "item_id": "3da2b9ca97684916b75c4013f95d18ab",
     "item_modified": 1794320292000,
     "owner": "IMF-portwatch_imf_dataviz",
-    "query_where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-12'",
+    "query_where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-13'",
     "record_count": 8691,
     "service_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer"
   },
