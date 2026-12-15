@@ -48,7 +48,7 @@
     {
       "repository": "astronomical-signs",
       "repository_url": "https://github.com/Biblejustin/astronomical-signs",
-      "sha256": "e6b4952600129368e548fbfba15012a643f5c4b7bb832845052fc5bc83d4c0fd",
+      "sha256": "3310f54d491bf51bdcc70012223f14f25e482586b704a1832df9c914caaf4a25",
       "size_bytes": 6710,
       "source_path": "data/eclipses/monitor.json",
       "source_state": "local_working_copy",
@@ -57,7 +57,7 @@
     {
       "repository": "astronomical-signs",
       "repository_url": "https://github.com/Biblejustin/astronomical-signs",
-      "sha256": "f55429be9f171be84e8d94a46f5dd4b942a3d2049250bf78ea972a2cb0a82e90",
+      "sha256": "290275c4f2a0ac4c33bf98536db583bea9e2a7114f773b30b2907789afd118cc",
       "size_bytes": 4752,
       "source_path": "data/eclipses/report.md",
       "source_state": "local_working_copy",
@@ -147,7 +147,7 @@
     {
       "repository": "israel-pressure-disasters",
       "repository_url": "https://github.com/Biblejustin/israel-pressure-disasters",
-      "sha256": "ecf3c717ea4aa53b05e89c556b7f2ad4609f3266c59f9d055e89ea71b5102563",
+      "sha256": "d8777df9fa7b21dac96330fb6522aea472d56e007e3d58ac956e5593951eab16",
       "size_bytes": 1963,
       "source_path": "data/analysis_manifest.json",
       "source_state": "local_working_copy",
@@ -237,7 +237,7 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "a597ba259e1a1a4cc3088f8db7d4dc7cbc0f7879e641b0029ee17fbeb7b58a70",
+      "sha256": "566efc9481d708cdc02df454f40e4dcaa837ed66404bc9f79ebc19645571c31c",
       "size_bytes": 12493,
       "source_path": "data/climate/source_manifest.json",
       "source_state": "local_working_copy",
@@ -264,7 +264,7 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "7f46a581760c0413ccf693998e7817f1703337e6a4a440a30b6db981fce212c4",
+      "sha256": "e06b255ee0b57a77b59edbc8b176b3c25111eda088c84c5df9457737590d1c8b",
       "size_bytes": 2754535,
       "source_path": "data/kinneret_levels.csv",
       "source_state": "local_working_copy",
@@ -273,7 +273,7 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "4493fb3a77ddf913869e67b15dc3af46fa64cd1ff32909ec2c8a3de4566d4b88",
+      "sha256": "17628c3d414c0e1bc5db2d79da907000f72fb42ddd8d7406c4d671ef81a16393",
       "size_bytes": 39237,
       "source_path": "data/water_covariates_reported.csv",
       "source_state": "local_working_copy",
@@ -282,7 +282,7 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "4e22cd967590545d00ec8138f1fcc82003ec3767692c19e3a2fbe72b923a9af8",
+      "sha256": "928162f0a931f473e8241aef1f4aae8625128fad8fc879bd064fda21ce0deed4",
       "size_bytes": 4699,
       "source_path": "data/water_security_metadata.json",
       "source_state": "local_working_copy",
@@ -309,7 +309,7 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "9322d5118bfd411b0edd68931fb0625fdfa42d15ae871584d4f4f180a59bd89e",
+      "sha256": "527c57043e86b27a39a6154b9306eef26dc9005ae6ae18c95d70da2bd0432a20",
       "size_bytes": 8232,
       "source_path": "results/climate_monitor.json",
       "source_state": "local_working_copy",
@@ -363,7 +363,7 @@
     {
       "repository": "israel-rain-agriculture",
       "repository_url": "https://github.com/Biblejustin/israel-rain-agriculture",
-      "sha256": "f5ff8b25b71a53af8e5e178308d9f3e0cb875de0e56a5aaee38245177d8a5824",
+      "sha256": "d33afdf40c1dfcbda3d00a9e5fb56fe062fa8d87aca839c9d6e872acbf0d826d",
       "size_bytes": 1595,
       "source_path": "results/crop_rain_manifest.json",
       "source_state": "local_working_copy",
