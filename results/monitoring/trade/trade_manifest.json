@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-15T06:50:07.003085-06:00",
+  "as_of": "2026-12-16T06:48:19.761292-06:00",
   "eligible_fits": 6,
   "interpretation": "Historical exploratory associations; repeated shipping exposures and common crisis shocks limit causal interpretation. Official FX may differ from market rates. Pointwise slope intervals are not simultaneous.",
-  "observation_fingerprint": "58f7a8b60c4b1a2b4707af5c0fb69d30182bfcce71cc91cb75f094c632c749fc",
+  "observation_fingerprint": "569c5f09a3416b9226b4f2565953dc0945f3bc7c155d80d2e6a472d35a8b0c03",
   "outputs": {
     "cereal_dependence.csv": {
       "rows": 127,
@@ -26,11 +26,11 @@
     },
     "shipping_monthly.csv": {
       "rows": 285,
-      "sha256": "68734beab9913ea052c0195af27de4286365f6cf7eb4a8d2113a435c285a4dcb"
+      "sha256": "f66c7a2c4bd299c6b52c5c116483c505ae746c367ba12fd767c92b692f690564"
     },
     "trade_food_tests.csv": {
       "rows": 192,
-      "sha256": "f7cfe58d0cbbc7904aa7bb8ae5c47351b480b69fd1e79a945969466b70356349"
+      "sha256": "afaab736b86769996ab0ecbbe8c5af4f66f85f110c83507f082ae39ccb10154d"
     }
   },
   "passing_cells": 0,
@@ -38,20 +38,20 @@
   "plan_sha256": "869b45de8bca7f9925bfd950d1b5585f135a231e4e3f931ff6623c6d9bab645c",
   "planned_fits": 192,
   "plot_sha256": "3a9aa60e0297fe300ee1e35e6b45d001ecacc145b080c0748006697f269de91e",
-  "report_sha256": "da58101284ebc11940aa7db7480bb7fcd286f753f89e20758c5db94161d2a520",
+  "report_sha256": "7a62e680ad68e8519e849d88dece4be4c662c2f4a2a89643087c4809f0763db8",
   "schema_version": 1,
   "source_manifests": {
     "climate": {
-      "sha256": "6e05df4ae6a2f0fa04a472cb7acb41fa53c41735c517a2fc0b31f39f36d5678a",
+      "sha256": "58e35095978b88a114c6f165fff04cc14f9e2016d801471469090196500b5c23",
       "snapshot_id": "94800205acb836d4dd64775622bd20e6d67de8b7a09524ca694a49165b07b626"
     },
     "economic": {
-      "sha256": "46a11bae9047e1e694f8314c64518cc735c5b561f1bd1d23d7df97c2c18df7df",
+      "sha256": "fe01d1f653fc8b9ad4afa5b84c2c068e53257743ac0e2caf5e69fbc84f029058",
       "snapshot_id": "1de1cf2244d5100308a8a2cb134c22a5a6e2156e85c40127ffd6f410eca248ad"
     },
     "shipping": {
-      "sha256": "022dffd2338e6a8ded4e9d89719ed6f17e1c3eb3428ae0833ee54c6f4776392b",
-      "snapshot_id": "df79353e9cb325ca6a2ca06bf5edfc72095143081fe782371402dd584bb1c1a0"
+      "sha256": "dcd71fa0ed7bf42a1e8be5dbd92cafa0ae1183d5c6a7770c6dbe0f4b1a4cb313",
+      "snapshot_id": "d3055356158551e90e96c739e3b87ed50375929a036ec82114044547792586f4"
     }
   }
 }
