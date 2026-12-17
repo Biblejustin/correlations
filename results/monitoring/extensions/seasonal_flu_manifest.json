@@ -1,7 +1,7 @@
 {
-  "as_of_utc": "2026-12-16T12:48:16.332826+00:00",
+  "as_of_utc": "2026-12-17T12:47:52.821826+00:00",
   "design_fixed_at_utc": "2026-09-06T02:29:50Z",
-  "input_rows": 111838,
+  "input_rows": 111839,
   "latest_expected_week_end": "2026-12-06",
   "latest_expected_week_start": "2026-11-30",
   "limitations": [
@@ -14,7 +14,7 @@
   "output_sha256": {
     "seasonal_flu.md": "ce2c86e698507c247a8052808f61ef8c04016c745fdfcd9069a673e9d24c5540",
     "seasonal_flu_baseline_windows.csv": "da22d739a11b550f4e36609dccce3bbe40b62462c29e9faf5d7f79cb42419071",
-    "seasonal_flu_row_quality.csv": "3fc10c8de9dbf47e77662ccf754775002b0ccc15896f64168959392ba534560c",
+    "seasonal_flu_row_quality.csv": "4a9b917a0e3a79d79f2c0430159e1dfafb78ea9155f08477019303a2ddbb703e",
     "seasonal_flu_weekly.csv": "40392b8efb31c8926112ad025edbca5febe845217e375b2bd0616492409917bf"
   },
   "plan": {

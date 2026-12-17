@@ -91,13 +91,13 @@
   ],
   "requests": [
     {
-      "fetched_at": "2026-12-16T12:40:38.107865+00:00",
+      "fetched_at": "2026-12-17T12:39:11.832872+00:00",
       "published_at": null,
       "sha256": "7ca4c8576ff10781db91799ce1e288fd9e2a541b675a42136612de135b0f1c2d",
       "url": "https://data.humdata.org/api/3/action/package_show?id=global-acute-food-insecurity-country-data"
     },
     {
-      "fetched_at": "2026-12-16T12:40:53.798520+00:00",
+      "fetched_at": "2026-12-17T12:39:13.038196+00:00",
       "published_at": "Tue, 15 Dec 2026 11:24:30 GMT",
       "sha256": "588a2e49fbf1f6d5c9ab43a015784d01949cbcf6b0d5563e6cd4d3e8ec3c58ad",
       "url": "https://data.humdata.org/dataset/7a7e7428-b8d7-4d2e-91d3-19100500e016/resource/23d51849-5926-422c-a58a-f9bd68088f20/download/ipc_global_national_long.csv"
