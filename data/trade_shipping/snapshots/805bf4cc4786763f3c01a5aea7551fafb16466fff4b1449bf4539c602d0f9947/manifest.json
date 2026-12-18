@@ -1,0 +1,341 @@
+{
+  "as_of_utc": "2026-12-18T12:44:39.270118+00:00",
+  "chokepoints": {
+    "chokepoint1": [
+      "Suez Canal",
+      "Suez Canal"
+    ],
+    "chokepoint4": [
+      "Bab el-Mandeb Strait",
+      "Bab el-Mandeb"
+    ],
+    "chokepoint6": [
+      "Strait of Hormuz",
+      "Strait of Hormuz"
+    ]
+  },
+  "citation": "Sources: UN Global Platform; IMF PortWatch (portwatch.imf.org).",
+  "documentation": [
+    "https://portwatch.imf.org/pages/data-and-methodology",
+    "https://www.arcgis.com/sharing/rest/content/items/3da2b9ca97684916b75c4013f95d18ab?f=json",
+    "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025093-print-pdf.pdf"
+  ],
+  "fetched_at": "2026-12-18T12:44:44.859005+00:00",
+  "implementation_sha256": "f58a597323cfc5f51996af208848c3ca1006e80ea2096299c0b7df82a1e42599",
+  "inputs": [
+    {
+      "fetched_at": "2026-12-18T12:44:39.594795+00:00",
+      "name": "item",
+      "params": {
+        "f": "json"
+      },
+      "path": "raw/8d3293d0786cd9b202eb3e36d0bed3bde2aaddfaf91dac264c0d86057dbca5d5.json.gz",
+      "published_at": null,
+      "sha256": "8d3293d0786cd9b202eb3e36d0bed3bde2aaddfaf91dac264c0d86057dbca5d5",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/3da2b9ca97684916b75c4013f95d18ab"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:39.706809+00:00",
+      "name": "service",
+      "params": {
+        "f": "json"
+      },
+      "path": "raw/7cfbdd826276450a848afa99145a5b49346d6191f5f7c34516e0d3ac6b43b00c.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "7cfbdd826276450a848afa99145a5b49346d6191f5f7c34516e0d3ac6b43b00c",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:39.714348+00:00",
+      "name": "layer_before",
+      "params": {
+        "f": "json"
+      },
+      "path": "raw/bb9bafb87d2cbe1674809afa24817c9f561ff723d21e149b800ed61cb7422b80.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "bb9bafb87d2cbe1674809afa24817c9f561ff723d21e149b800ed61cb7422b80",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:40.581296+00:00",
+      "name": "count_before",
+      "params": {
+        "f": "json",
+        "returnCountOnly": "true",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/97f930928e0fc92bc02aa77500150c350583540822035d1ba0ada89ce42964b2.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "97f930928e0fc92bc02aa77500150c350583540822035d1ba0ada89ce42964b2",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:41.215350+00:00",
+      "name": "ids_before",
+      "params": {
+        "f": "json",
+        "returnIdsOnly": "true",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/550bb4385f4aaa50f5ed3e98f3a62e38af91b20efe5c01e1918ac12cb6289021.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "550bb4385f4aaa50f5ed3e98f3a62e38af91b20efe5c01e1918ac12cb6289021",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:41.364845+00:00",
+      "name": "page_0",
+      "params": {
+        "f": "json",
+        "orderByFields": "ObjectId ASC",
+        "outFields": "date,year,month,day,portid,portname,n_container,n_dry_bulk,n_general_cargo,n_roro,n_tanker,n_cargo,n_total,capacity_container,capacity_dry_bulk,capacity_general_cargo,capacity_roro,capacity_tanker,capacity_cargo,capacity,ObjectId",
+        "resultOffset": 0,
+        "resultRecordCount": 1000,
+        "returnGeometry": "false",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/d96f061615650f97f66826a49a57d30eca49fbffad4a9b3dbc83483e7def9d20.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "d96f061615650f97f66826a49a57d30eca49fbffad4a9b3dbc83483e7def9d20",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:41.548555+00:00",
+      "name": "page_1000",
+      "params": {
+        "f": "json",
+        "orderByFields": "ObjectId ASC",
+        "outFields": "date,year,month,day,portid,portname,n_container,n_dry_bulk,n_general_cargo,n_roro,n_tanker,n_cargo,n_total,capacity_container,capacity_dry_bulk,capacity_general_cargo,capacity_roro,capacity_tanker,capacity_cargo,capacity,ObjectId",
+        "resultOffset": 1000,
+        "resultRecordCount": 1000,
+        "returnGeometry": "false",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/89a4c84168f8116b77fe790d65130c157a942c606e7dcbb055b5836cf347aa53.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "89a4c84168f8116b77fe790d65130c157a942c606e7dcbb055b5836cf347aa53",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:41.888874+00:00",
+      "name": "page_2000",
+      "params": {
+        "f": "json",
+        "orderByFields": "ObjectId ASC",
+        "outFields": "date,year,month,day,portid,portname,n_container,n_dry_bulk,n_general_cargo,n_roro,n_tanker,n_cargo,n_total,capacity_container,capacity_dry_bulk,capacity_general_cargo,capacity_roro,capacity_tanker,capacity_cargo,capacity,ObjectId",
+        "resultOffset": 2000,
+        "resultRecordCount": 1000,
+        "returnGeometry": "false",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/270d73eb26f63d1fd3f5fd042c2edfa27df3e118b3f353e58ab38eef5b9aa325.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "270d73eb26f63d1fd3f5fd042c2edfa27df3e118b3f353e58ab38eef5b9aa325",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:42.723380+00:00",
+      "name": "page_3000",
+      "params": {
+        "f": "json",
+        "orderByFields": "ObjectId ASC",
+        "outFields": "date,year,month,day,portid,portname,n_container,n_dry_bulk,n_general_cargo,n_roro,n_tanker,n_cargo,n_total,capacity_container,capacity_dry_bulk,capacity_general_cargo,capacity_roro,capacity_tanker,capacity_cargo,capacity,ObjectId",
+        "resultOffset": 3000,
+        "resultRecordCount": 1000,
+        "returnGeometry": "false",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/5c06bb920bccec0af742a5a9218b548335de1f2f00c34d04845924ceb8f4bb28.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "5c06bb920bccec0af742a5a9218b548335de1f2f00c34d04845924ceb8f4bb28",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:43.119093+00:00",
+      "name": "page_4000",
+      "params": {
+        "f": "json",
+        "orderByFields": "ObjectId ASC",
+        "outFields": "date,year,month,day,portid,portname,n_container,n_dry_bulk,n_general_cargo,n_roro,n_tanker,n_cargo,n_total,capacity_container,capacity_dry_bulk,capacity_general_cargo,capacity_roro,capacity_tanker,capacity_cargo,capacity,ObjectId",
+        "resultOffset": 4000,
+        "resultRecordCount": 1000,
+        "returnGeometry": "false",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/891095c22e969fbd952e707e9bee73674f79c15ba94ff0d8c726dcb4c63859a8.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "891095c22e969fbd952e707e9bee73674f79c15ba94ff0d8c726dcb4c63859a8",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:43.523634+00:00",
+      "name": "page_5000",
+      "params": {
+        "f": "json",
+        "orderByFields": "ObjectId ASC",
+        "outFields": "date,year,month,day,portid,portname,n_container,n_dry_bulk,n_general_cargo,n_roro,n_tanker,n_cargo,n_total,capacity_container,capacity_dry_bulk,capacity_general_cargo,capacity_roro,capacity_tanker,capacity_cargo,capacity,ObjectId",
+        "resultOffset": 5000,
+        "resultRecordCount": 1000,
+        "returnGeometry": "false",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/841ac0960776dfabb70ec18ef85f96f20ccec717b1cf94568138712e4bd6f725.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "841ac0960776dfabb70ec18ef85f96f20ccec717b1cf94568138712e4bd6f725",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:43.802447+00:00",
+      "name": "page_6000",
+      "params": {
+        "f": "json",
+        "orderByFields": "ObjectId ASC",
+        "outFields": "date,year,month,day,portid,portname,n_container,n_dry_bulk,n_general_cargo,n_roro,n_tanker,n_cargo,n_total,capacity_container,capacity_dry_bulk,capacity_general_cargo,capacity_roro,capacity_tanker,capacity_cargo,capacity,ObjectId",
+        "resultOffset": 6000,
+        "resultRecordCount": 1000,
+        "returnGeometry": "false",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/b78dc82618dff90df543d6792105c162d8dbd61d76957a1a95d7c20b5f6ab58d.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "b78dc82618dff90df543d6792105c162d8dbd61d76957a1a95d7c20b5f6ab58d",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:44.209844+00:00",
+      "name": "page_7000",
+      "params": {
+        "f": "json",
+        "orderByFields": "ObjectId ASC",
+        "outFields": "date,year,month,day,portid,portname,n_container,n_dry_bulk,n_general_cargo,n_roro,n_tanker,n_cargo,n_total,capacity_container,capacity_dry_bulk,capacity_general_cargo,capacity_roro,capacity_tanker,capacity_cargo,capacity,ObjectId",
+        "resultOffset": 7000,
+        "resultRecordCount": 1000,
+        "returnGeometry": "false",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/9b5035186920a7a13a7c0dbcbb1af2e9c41ba6e89a1fa4b3d52482a29a8eb095.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "9b5035186920a7a13a7c0dbcbb1af2e9c41ba6e89a1fa4b3d52482a29a8eb095",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:44.823272+00:00",
+      "name": "page_8000",
+      "params": {
+        "f": "json",
+        "orderByFields": "ObjectId ASC",
+        "outFields": "date,year,month,day,portid,portname,n_container,n_dry_bulk,n_general_cargo,n_roro,n_tanker,n_cargo,n_total,capacity_container,capacity_dry_bulk,capacity_general_cargo,capacity_roro,capacity_tanker,capacity_cargo,capacity,ObjectId",
+        "resultOffset": 8000,
+        "resultRecordCount": 1000,
+        "returnGeometry": "false",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/2c4543abfbbcbfcf65f163a87504062a65bbe69ee1191f430d203eb7ed5ee5db.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "2c4543abfbbcbfcf65f163a87504062a65bbe69ee1191f430d203eb7ed5ee5db",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:44.839291+00:00",
+      "name": "ids_after",
+      "params": {
+        "f": "json",
+        "returnIdsOnly": "true",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/550bb4385f4aaa50f5ed3e98f3a62e38af91b20efe5c01e1918ac12cb6289021.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "550bb4385f4aaa50f5ed3e98f3a62e38af91b20efe5c01e1918ac12cb6289021",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:44.851159+00:00",
+      "name": "count_after",
+      "params": {
+        "f": "json",
+        "returnCountOnly": "true",
+        "where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'"
+      },
+      "path": "raw/97f930928e0fc92bc02aa77500150c350583540822035d1ba0ada89ce42964b2.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "97f930928e0fc92bc02aa77500150c350583540822035d1ba0ada89ce42964b2",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query"
+    },
+    {
+      "fetched_at": "2026-12-18T12:44:44.859005+00:00",
+      "name": "layer_after",
+      "params": {
+        "f": "json"
+      },
+      "path": "raw/bb9bafb87d2cbe1674809afa24817c9f561ff723d21e149b800ed61cb7422b80.json.gz",
+      "published_at": "Tue, 15 Dec 2026 17:14:12 GMT",
+      "sha256": "bb9bafb87d2cbe1674809afa24817c9f561ff723d21e149b800ed61cb7422b80",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0"
+    }
+  ],
+  "item_id": "3da2b9ca97684916b75c4013f95d18ab",
+  "limitations": [
+    "AIS-derived estimated transit volume in metric tons; not measured grain cargo, national imports, customs trade, or bare maximum ship capacity.",
+    "Transit counts and class aggregates overlap; never add cargo/total to component classes or treat the three routes as independent shocks.",
+    "Calendar rows do not establish complete AIS reception or vessel coverage. Missing records and null values remain unavailable, never zero.",
+    "Source publishes preliminary weekly updates (Tuesday 9 AM ET); seven elapsed days is a project exclusion rule, not an IMF stabilization guarantee.",
+    "All history can revise after AIS, methodology, or coverage changes. Retained snapshots do not reconstruct release-time historical availability.",
+    "No country, commodity, origin/destination, rerouting, price, or causal interpretation can be inferred from these route totals alone."
+  ],
+  "outputs": {
+    "coverage.csv": {
+      "path": "snapshots/805bf4cc4786763f3c01a5aea7551fafb16466fff4b1449bf4539c602d0f9947/coverage.csv",
+      "rows": 3,
+      "sha256": "528d942a2bac0734b91c2e299b9f24d93e7a039fe29d3d9334e9dfdd583fbfcd"
+    },
+    "daily.csv": {
+      "path": "snapshots/805bf4cc4786763f3c01a5aea7551fafb16466fff4b1449bf4539c602d0f9947/daily.csv",
+      "rows": 8727,
+      "sha256": "ea634d425bd6369f8f2a6282b7acee57f4016c7fc0d621f2262432cc17dd6d09"
+    }
+  },
+  "previous_snapshot_id": "08a1249583bad30fdb4e55643415a66485b9e53c4cfc982da951708380382710",
+  "reporting_lag_days": 7,
+  "schema_version": 1,
+  "snapshot_id": "805bf4cc4786763f3c01a5aea7551fafb16466fff4b1449bf4539c602d0f9947",
+  "source": {
+    "editing_info": {
+      "dataLastEditDate": 1797354852472,
+      "lastEditDate": 1797354852472,
+      "schemaLastEditDate": 1797354852472
+    },
+    "field_types": {
+      "ObjectId": "esriFieldTypeOID",
+      "capacity": "esriFieldTypeInteger",
+      "capacity_cargo": "esriFieldTypeInteger",
+      "capacity_container": "esriFieldTypeInteger",
+      "capacity_dry_bulk": "esriFieldTypeInteger",
+      "capacity_general_cargo": "esriFieldTypeInteger",
+      "capacity_roro": "esriFieldTypeInteger",
+      "capacity_tanker": "esriFieldTypeInteger",
+      "date": "esriFieldTypeDateOnly",
+      "day": "esriFieldTypeInteger",
+      "month": "esriFieldTypeInteger",
+      "n_cargo": "esriFieldTypeInteger",
+      "n_container": "esriFieldTypeInteger",
+      "n_dry_bulk": "esriFieldTypeInteger",
+      "n_general_cargo": "esriFieldTypeInteger",
+      "n_roro": "esriFieldTypeInteger",
+      "n_tanker": "esriFieldTypeInteger",
+      "n_total": "esriFieldTypeInteger",
+      "portid": "esriFieldTypeString",
+      "portname": "esriFieldTypeString",
+      "year": "esriFieldTypeInteger"
+    },
+    "item_id": "3da2b9ca97684916b75c4013f95d18ab",
+    "item_modified": 1794320292000,
+    "owner": "IMF-portwatch_imf_dataviz",
+    "query_where": "portid IN ('chokepoint1','chokepoint4','chokepoint6') AND date >= DATE '2019-01-01' AND date <= DATE '2026-12-18'",
+    "record_count": 8712,
+    "service_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer"
+  },
+  "source_id": "imf_portwatch_daily_chokepoints",
+  "source_version": "3da2b9ca97684916b75c4013f95d18ab; source edit 1797354852472",
+  "start_date": "2019-01-01",
+  "trade_plan_sha256": "869b45de8bca7f9925bfd950d1b5585f135a231e4e3f931ff6623c6d9bab645c"
+}

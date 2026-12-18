@@ -1,6 +1,6 @@
 # Regional monitoring
 
-Generated 2026-12-17. Fixed pilot: ISR, PSE, LBN, UKR, SDN, ETH, SOM, YEM.
+Generated 2026-12-18. Fixed pilot: ISR, PSE, LBN, UKR, SDN, ETH, SOM, YEM.
 
 Observed dates, source coverage and projections remain separate. This is a research monitor, not a prophetic fulfillment score.
 
@@ -12,7 +12,7 @@ Observed dates, source coverage and projections remain separate. This is a resea
 | unhcr | 624 | 2025-12-31 | — |
 | vdem | 208 | 2025-12-31 | — |
 | wfp | 106,593 | 2026-11-30 | — |
-| who | 2,833 | 2026-12-13 | — |
+| who | 2,839 | 2026-12-13 | — |
 | worldbank | 208 | 2025-12-31 | — |
 
 ## Food security: latest current assessment
@@ -67,7 +67,7 @@ IDMC annual GIDD export via HDX. Flows count displacement movements; one person 
 | ISR | 2026-11-23–2026-11-29 | 24 | 63 | 38.1% |
 | PSE | 2026-03-16–2026-03-22 | 1 | 26 | 3.8% |
 | LBN | 2026-12-07–2026-12-13 | 9 | 23 | 39.1% |
-| UKR | 2026-11-16–2026-11-22 | 5 | 77 | 6.5% |
+| UKR | 2026-12-07–2026-12-13 | 3 | 70 | 4.3% |
 | SDN | 2026-11-16–2026-11-22 | 7 | 66 | 10.6% |
 | ETH | 2026-11-02–2026-11-08 | 14 | 126 | 11.1% |
 | SOM | 2026-07-27–2026-08-02 | 1 | 44 | 2.3% |

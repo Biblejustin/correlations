@@ -1,7 +1,7 @@
 {
-  "as_of_utc": "2026-12-17T12:47:52.821826+00:00",
+  "as_of_utc": "2026-12-18T12:52:09.626430+00:00",
   "design_fixed_at_utc": "2026-09-06T02:29:50Z",
-  "input_rows": 111839,
+  "input_rows": 111845,
   "latest_expected_week_end": "2026-12-06",
   "latest_expected_week_start": "2026-11-30",
   "limitations": [
@@ -12,10 +12,10 @@
     "Missing, invalid, partial, projected and low-testing weeks are unavailable; absent weeks are never filled with zero."
   ],
   "output_sha256": {
-    "seasonal_flu.md": "ce2c86e698507c247a8052808f61ef8c04016c745fdfcd9069a673e9d24c5540",
+    "seasonal_flu.md": "6bfce954686ef516a53d6f073670eefd0fea6204f08e537c8bb4716b000b04f0",
     "seasonal_flu_baseline_windows.csv": "da22d739a11b550f4e36609dccce3bbe40b62462c29e9faf5d7f79cb42419071",
-    "seasonal_flu_row_quality.csv": "4a9b917a0e3a79d79f2c0430159e1dfafb78ea9155f08477019303a2ddbb703e",
-    "seasonal_flu_weekly.csv": "40392b8efb31c8926112ad025edbca5febe845217e375b2bd0616492409917bf"
+    "seasonal_flu_row_quality.csv": "af1ea3f9b0d4a48a9fa32cf89c35be60da5f57a901b9f72ba402545778edf2a1",
+    "seasonal_flu_weekly.csv": "e305aee597975165bf47441de61fbcd606ba0f00538231719dac77467fea4e45"
   },
   "plan": {
     "baseline": "Specimen-weighted positivity within each qualifying historical five-week seasonal window; median across qualifying windows. All baseline weeks end before the target starts and belong to earlier ISO years. ISO week53 maps to week52 only if the historical year lacks53.",
@@ -45,8 +45,8 @@
   "status_counts": {
     "available": 33,
     "insufficient_baseline": 17,
-    "low_testing": 132,
-    "unobserved_week": 234
+    "low_testing": 134,
+    "unobserved_week": 232
   },
   "surveillance_streams": 8
 }
