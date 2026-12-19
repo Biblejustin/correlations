@@ -1118,7 +1118,7 @@ id,year,locationName,latitude,longitude,eqMagnitude,damageAmountOrder,eqMagUnk,p
 1570,1805,IRAN:  BABOL,36.3,52.4,,2,,True,IRAN,140,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 1571,1805,VENEZUELA:  CUMANA,10.5,-64.2,,2,,True,VENEZUELA,160,8,,,,,,1,,,2,1,1,27,,,,,,,,13,,,,,,,,,,,,,,,,,
 1572,1805,"COLOMBIA:  HONDA,MARIQUITA",5.37,-74.87,6.1,3,,True,COLOMBIA,160,8,3,,3,15,200,3,,200,3,3,6,16,,,3,,3,,3,8,6.1,3,15,,,,,,0,,,,,,,,
-1575,1805,"ITALY:  MOLISE, ROSOLONE, NAPOLI (NAPLES), ISERNIA",41.2,14.7,,4,,True,ITALY,130,11,4,,,,5600,,,,,,7,26,,,,,,,,20,,,57,,,,,,,,,,,,,,
+1575,1805,"ITALY:  MOLISE, ROSOLONE, NAPOLI (NAPLES), ISERNIA",41.5,14.467,,4,,True,ITALY,130,11,4,3217,,,5600,,,,,,7,26,,,,,,,,20,,,57,,,,,,,,,,,,,,
 1577,1806,"MEXICO:  JALISCO,OAXACA,MICHOACAN",18.9,-103.8,7.5,4,,True,MEXICO,150,8,4,,4,,2000,3,7.5,2000,4,3,3,25,,,,,,,,,,,,,,,,,,,,,,,,,
 1579,1806,PERU:  LIMA,-12.1,-77.1,7.5,1,,True,PERU,160,8,,596,,30,,,7.5,,1,,12,1,,,,,,,,23,,,,,,,,,,,,,,,,,
 1580,1808,ECUADOR:  QUITO,-0.217,-78.5,,1,,True,ECUADOR,160,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,
