@@ -19,21 +19,21 @@
     "UKR",
     "YEM"
   ],
-  "fetched_at": "2026-12-21T12:40:45.631472+00:00",
+  "fetched_at": "2026-12-22T12:40:25.132813+00:00",
   "observed_from": "2000-01-01",
   "observed_through": "2025-12-31",
   "projected_through": null,
   "provenance_note": "Publication time may be unavailable; ingestion time is not publication time.",
   "requests": [
     {
-      "fetched_at": "2026-12-21T12:40:45.631472+00:00",
-      "published_at": "Sun, 20 Dec 2026 12:41:00 GMT",
+      "fetched_at": "2026-12-22T12:40:25.132813+00:00",
+      "published_at": "Tue, 22 Dec 2026 12:40:25 GMT",
       "sha256": "4c499760b556a80a0a8a4d289f4c2da3f7d3dee344363cbab53d7d1850a72b82",
       "url": "https://api.worldbank.org/v2/country/ISR;PSE;LBN;UKR;SDN;ETH;SOM;YEM/indicator/SP.POP.TOTL?format=json&date=2000%3A2025&per_page=1000&page=1"
     }
   ],
   "rows": 208,
   "schema_version": 1,
-  "sha256": "d58f282d537e1f1e48c7d591e12ecb5461da40f308df9664938f7ba5c740e292",
+  "sha256": "9b1c2fb8a89076b99948b8ded85e9e5ee75d58436205d46be0eacc82649dfbea",
   "source_id": "population"
 }

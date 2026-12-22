@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-20T12:41:27.914094",
+  "as_of_utc": "2026-12-22T12:44:32.609455",
   "cereal_definition": {
     "formula": "100*(imports-exports)/(production+imports-exports), three-year average",
     "item": "Cereal import dependency ratio (percent) (3-year average)",
@@ -49,8 +49,8 @@
       "source_url": "https://api.worldbank.org/v2/country/ISR;PSE;LBN;UKR;SDN;ETH;SOM;YEM?format=json&per_page=100"
     },
     "fao_catalog": {
-      "path": "raw/fao_catalog/dbc3752cc0f20fb92488d4068625bf115fe9429fcba175fbad3f2d300b9cc038.gz",
-      "sha256": "dbc3752cc0f20fb92488d4068625bf115fe9429fcba175fbad3f2d300b9cc038",
+      "path": "raw/fao_catalog/f920aac26b20cf03186a1971b45cb5ee31b33323fa3e0c3d181454cc1f127827.gz",
+      "sha256": "f920aac26b20cf03186a1971b45cb5ee31b33323fa3e0c3d181454cc1f127827",
       "source_url": "https://bulks-faostat.fao.org/production/datasets_E.json"
     },
     "food_security": {
@@ -95,32 +95,32 @@
   },
   "requests": [
     {
-      "fetched_at": "2026-12-20T12:41:28.048044+00:00",
-      "published_at": "Sun, 20 Dec 2026 01:58:52 GMT",
+      "fetched_at": "2026-12-22T12:44:32.662133+00:00",
+      "published_at": "Mon, 21 Dec 2026 12:45:38 GMT",
       "sha256": "6ae8f1f9d3dbf039b3b86dd84bb26b0a0fefcd2342e8e7dad289e97daa3f1d82",
       "url": "https://api.worldbank.org/v2/indicator/DPANUSLCU?format=json"
     },
     {
-      "fetched_at": "2026-12-20T12:41:28.595594+00:00",
-      "published_at": "Sun, 20 Dec 2026 12:41:28 GMT",
+      "fetched_at": "2026-12-22T12:44:32.686608+00:00",
+      "published_at": "Mon, 21 Dec 2026 12:45:39 GMT",
       "sha256": "eb5f5434221e4535ce11474bc35cd0d581127824ae951d06858fb700542b37e5",
       "url": "https://api.worldbank.org/v2/country/ISR;PSE;LBN;UKR;SDN;ETH;SOM;YEM?format=json&per_page=100"
     },
     {
-      "fetched_at": "2026-12-20T12:41:28.768484+00:00",
+      "fetched_at": "2026-12-22T12:44:32.819637+00:00",
       "published_at": "Mon, 23 Nov 2026 10:39:59 GMT",
       "sha256": "dc5b604debef710317979d563028b13daf2b8a0e1d5b6a9d2761c1001e114a9b",
       "url": "https://bulks-faostat.fao.org/production/Food_Security_Data_E_All_Data_(Normalized).zip"
     },
     {
-      "fetched_at": "2026-12-20T12:41:28.788956+00:00",
-      "published_at": "Tue, 15 Dec 2026 16:35:17 GMT",
-      "sha256": "dbc3752cc0f20fb92488d4068625bf115fe9429fcba175fbad3f2d300b9cc038",
+      "fetched_at": "2026-12-22T12:44:32.846888+00:00",
+      "published_at": "Tue, 22 Dec 2026 10:10:52 GMT",
+      "sha256": "f920aac26b20cf03186a1971b45cb5ee31b33323fa3e0c3d181454cc1f127827",
       "url": "https://bulks-faostat.fao.org/production/datasets_E.json"
     },
     {
-      "fetched_at": "2026-12-20T12:41:29.036467+00:00",
-      "published_at": "Sun, 20 Dec 2026 12:41:29 GMT",
+      "fetched_at": "2026-12-22T12:44:32.890115+00:00",
+      "published_at": "Mon, 21 Dec 2026 12:47:16 GMT",
       "sha256": "401615917267a24c3ec0e1a56f807b84154cadecd4305f195f134dbf68a75d2c",
       "url": "https://api.worldbank.org/v2/country/ISR;PSE;LBN;UKR;SDN;ETH;SOM;YEM/indicator/DPANUSLCU?source=15&date=2015M01:2026M12&format=json&per_page=20000&gapfill=N"
     }
