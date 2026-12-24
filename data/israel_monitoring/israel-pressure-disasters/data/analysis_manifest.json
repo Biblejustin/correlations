@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:44:57.897814+00:00",
+  "generated_at": "2026-12-24T12:43:49.214541+00:00",
   "design": {
     "schema_version": 1,
     "study_start": "1991-01-01",
@@ -30,7 +30,7 @@
   "input_sha256": {
     "coverage.json": "8888d1b5c6b6f6ae2ec7d8ce7c0557d28eef8326a42c24c3e133549cb0ed68bc",
     "noaa_billion_dollar_events.csv": "fbe9bbcba93bd90e8e49aed9ca6f93869c5d136b1903ea00c50f8bc9ef36b976",
-    "fema_declarations.csv": "56091028d0f21787238d0b1c5c52a7db54a445a341c983cb580a8bcca6ad39af",
+    "fema_declarations.csv": "70dc2bbb36c6e7714f3326310860e9fa92857289f70ff55d04df6a5009ccb6b9",
     "us_pressure_events.csv": "732e5b192b227ebffc3085af3bdfc338b0f28a57e484a3364f94598d447c93c9",
     "us_proisrael_events.csv": "55d308c38bb7029cc961942ae56b3f362d4405eb5a3f3a0b195913fbbcb403d7"
   }

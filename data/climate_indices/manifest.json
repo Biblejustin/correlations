@@ -1,11 +1,11 @@
 {
-  "as_of_utc": "2026-12-23T12:41:38.898591",
+  "as_of_utc": "2026-12-24T12:42:16.886558",
   "definitions": {
     "dmi": "Monthly Indian Ocean west-minus-east SST anomaly gradient.",
     "rni": "Monthly relative Nino3.4 anomaly; annual means require12 Jan-Dec months.",
     "roni": "Three-month running mean displayed by full observation window; not used as a calendar-year control."
   },
-  "fetched_at": "2026-12-23T12:41:39.801086+00:00",
+  "fetched_at": "2026-12-24T12:42:17.550970+00:00",
   "inputs": {
     "cpc_definition": {
       "path": "raw/cpc_definition/65a2d533a4d615ea05447184118c1c91856a95d1797e3d64ef227a211a4e7045.gz",
@@ -72,31 +72,31 @@
   ],
   "requests": [
     {
-      "fetched_at": "2026-12-23T12:41:39.377107+00:00",
+      "fetched_at": "2026-12-24T12:42:17.227648+00:00",
       "published_at": null,
       "sha256": "65a2d533a4d615ea05447184118c1c91856a95d1797e3d64ef227a211a4e7045",
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/"
     },
     {
-      "fetched_at": "2026-12-23T12:41:39.654442+00:00",
+      "fetched_at": "2026-12-24T12:42:17.405221+00:00",
       "published_at": null,
       "sha256": "37fa372ee2538dc270fbde6479c05b979203e9f1d8bc0e1cec406e371248c68f",
       "url": "https://psl.noaa.gov/data/timeseries/month/DMI/"
     },
     {
-      "fetched_at": "2026-12-23T12:41:39.702280+00:00",
+      "fetched_at": "2026-12-24T12:42:17.452659+00:00",
       "published_at": "Thu, 03 Dec 2026 19:31:56 GMT",
       "sha256": "725a721fc9e5913672f4adfd1c140d4c5a92a5350aae9e42a7c241fffb45f39a",
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/Rnino34.ascii.txt"
     },
     {
-      "fetched_at": "2026-12-23T12:41:39.749025+00:00",
+      "fetched_at": "2026-12-24T12:42:17.499482+00:00",
       "published_at": "Thu, 03 Dec 2026 19:31:55 GMT",
       "sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c",
       "url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt"
     },
     {
-      "fetched_at": "2026-12-23T12:41:39.801086+00:00",
+      "fetched_at": "2026-12-24T12:42:17.550970+00:00",
       "published_at": "Mon, 26 Oct 2026 17:34:26 GMT",
       "sha256": "e243536c69444c7348fa6ea26ec39dec20094bdcac2436284348909826f804c2",
       "url": "https://psl.noaa.gov/data/timeseries/month/data/dmi.had.long.data"
