@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-25T12:42:32.818120+00:00",
+  "fetched_at": "2026-12-26T12:40:02.310057+00:00",
   "intervals": [
     {
       "end": "2026-09-09T11:32:04.120922+00:00",
       "start": "2026-08-29T04:46:32.481840+00:00"
     },
     {
-      "end": "2026-12-25T12:42:32.818120+00:00",
+      "end": "2026-12-26T12:40:02.310057+00:00",
       "start": "2026-10-30T04:35:23.374857+00:00"
     }
   ],
   "notes": "No coverage claimed between intervals; historical curated list is incomplete.",
-  "payload_sha256": "1259067ce53bad1e4529a2524709712af139e8d71d4ecfd6b19cb22c4779ea3f",
+  "payload_sha256": "cfc45e1f851ec15b7a16693cb280ff0cdcb8c7a72e8b68702f0126f98baca39f",
   "schema_version": 1,
   "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json"
 }

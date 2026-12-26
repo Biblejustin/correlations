@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-25T12:44:26.790067",
+  "as_of_utc": "2026-12-26T12:42:03.202522",
   "cereal_definition": {
     "formula": "100*(imports-exports)/(production+imports-exports), three-year average",
     "item": "Cereal import dependency ratio (percent) (3-year average)",
@@ -95,31 +95,31 @@
   },
   "requests": [
     {
-      "fetched_at": "2026-12-25T12:44:26.976939+00:00",
+      "fetched_at": "2026-12-26T12:42:03.257996+00:00",
       "published_at": "Fri, 25 Dec 2026 12:44:26 GMT",
       "sha256": "6ae8f1f9d3dbf039b3b86dd84bb26b0a0fefcd2342e8e7dad289e97daa3f1d82",
       "url": "https://api.worldbank.org/v2/indicator/DPANUSLCU?format=json"
     },
     {
-      "fetched_at": "2026-12-25T12:44:27.566983+00:00",
+      "fetched_at": "2026-12-26T12:42:03.281547+00:00",
       "published_at": "Fri, 25 Dec 2026 12:44:27 GMT",
       "sha256": "eb5f5434221e4535ce11474bc35cd0d581127824ae951d06858fb700542b37e5",
       "url": "https://api.worldbank.org/v2/country/ISR;PSE;LBN;UKR;SDN;ETH;SOM;YEM?format=json&per_page=100"
     },
     {
-      "fetched_at": "2026-12-25T12:44:28.064575+00:00",
+      "fetched_at": "2026-12-26T12:42:03.777793+00:00",
       "published_at": "Mon, 23 Nov 2026 10:39:59 GMT",
       "sha256": "dc5b604debef710317979d563028b13daf2b8a0e1d5b6a9d2761c1001e114a9b",
       "url": "https://bulks-faostat.fao.org/production/Food_Security_Data_E_All_Data_(Normalized).zip"
     },
     {
-      "fetched_at": "2026-12-25T12:44:28.108468+00:00",
+      "fetched_at": "2026-12-26T12:42:03.828105+00:00",
       "published_at": "Thu, 24 Dec 2026 14:34:39 GMT",
       "sha256": "60969d986ec4aad65fc1ba5795aab3e343e7ef2eef3e400080c6bc4a3266151b",
       "url": "https://bulks-faostat.fao.org/production/datasets_E.json"
     },
     {
-      "fetched_at": "2026-12-25T12:44:28.429662+00:00",
+      "fetched_at": "2026-12-26T12:42:03.870027+00:00",
       "published_at": "Fri, 25 Dec 2026 12:44:28 GMT",
       "sha256": "401615917267a24c3ec0e1a56f807b84154cadecd4305f195f134dbf68a75d2c",
       "url": "https://api.worldbank.org/v2/country/ISR;PSE;LBN;UKR;SDN;ETH;SOM;YEM/indicator/DPANUSLCU?source=15&date=2015M01:2026M12&format=json&per_page=20000&gapfill=N"
